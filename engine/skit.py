@@ -111,7 +111,7 @@ def prop(d, p, t):
         for i, (dx, dy) in enumerate(((-140, -50), (-50, -60), (40, -55), (130, -48), (-95, -110), (0, -118), (90, -108), (-45, -165), (45, -165))):
             r = 52 * s
             cx_, cy_ = x + dx * s, y + dy * s
-            d.ellipse([cx_ - r, cy_ - r, cx_ + r, cy_ + r], fill=L.hexc("#d9a15b"), outline=INK, width=7)
+            d.ellipse([cx_ - r, cy_ - r, cx_ + r, cy_ + r], fill=L.hexc(p.get("color", "#d9a15b")), outline=INK, width=7)
             for (ex_, ey_) in ((-18, -14), (14, -20), (4, 14)):
                 d.ellipse([cx_ + ex_ * s - 7 * s, cy_ + ey_ * s - 7 * s, cx_ + ex_ * s + 7 * s, cy_ + ey_ * s + 7 * s], fill=L.hexc("#5a3a22"))
     elif k == "bag":
