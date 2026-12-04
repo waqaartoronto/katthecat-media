@@ -1,6 +1,35 @@
 # Kat autopilot status
 ## Pending review
-(none)
+Batch 4: 14 skits, Thu Dec 18 12:00 → Thu Dec 24 19:30 (12:00 then 19:30 each day). Guilty: Kat 7 / him 7. Lines are (who: text). Floor = no fg.
+
+1. **Dec 18 12:00 · packs_too_much** · "when she packs for a 3 day trip 🧳" · Kat guilty · bedroom, bg #f9d9e6, props bag (pink) x3 growing, gift · lesson: sweet payoff wins.
+   S1 two-shot: kat: [excited] okay! all packed! · bf: [sleepy] it's three days, babe. S2 bag pile grows (bag s 1→1.6, 3 bags), close-up Kat sweat_big dart: kat: [nervous laugh] six sweaters is normal. S3 crash zoom on him, bags: bf: [sighs] ...is that MY hoodie in there? S4 Kat cry, shake, sting: kat: [crying] it smells like you! S5 hearts, he hugs: bf: [softly] fine. take two. · stickers: *3 DAYS*, *sweating*, *evidence*, swoon · sfx boing, whoosh, sting, purr.
+2. **Dec 18 19:30 · wrapping_loading** · "him wrapping your gift ⏳" · him guilty · living, bg #ffe3bf, gift prop, overlay loading · lesson: loading format (date night 1315 IG).
+   Loading bar label "wrapping…": 0% bf: [confident] i got this. · 31% tape on his paw, sweat: bf: [nervous laugh] tape is... sticky. · 72% Kat peeks, eyes squeeze: kat: [gasps] is that a gift or a potato? · 100% lumpy gift + hearts, ta-da: kat: [crying] it's perfect. i love it. · stickers: *3 rolls of tape*, ta-da! · sfx pop, crunch, sting, tada.
+3. **Dec 19 12:00 · stole_santa_hat** · "tag the one who steals your santa hat 🎅" · him guilty · snowy + snow, bg #cad8f3 · hats: him santa.
+   S1 Kat no hat: kat: [sniffles] babe, have you seen my santa hat? S2 him in hat, look away: bf: [nervous laugh] what hat? S3 crash zoom on his head, shake, sweat x3, sticker *evidence*: kat: [gasps] it's ON your HEAD! S4 Kat cry NOOOO. S5 he pulls a bigger one (Kat hat santa appears), hearts: bf: [softly] got you a bigger one. · sfx whoosh, sting, gulp, tada.
+4. **Dec 19 19:30 · while_shes_out** · "while she's out shopping btw 🛋️" · him guilty (caught) · xmas set, lights_on at end, bg #d5e9cf · lesson: "while they're out partying" hit 1279 IG.
+   S1 him alone, smirk, star prop: bf: [whispers] okay. operation christmas. S2 him running, sweat, lights flicker, clock "4:58": bf: [nervous laugh] she's back at five. S3 door sfx, Kat enters, crash zoom on him frozen: kat: [gasps] what did you DO? S4 lights_on + star_at, Kat cry happy: kat: [crying] you decorated everything! · stickers: *4:58*, *sweating*, ta-da! · sfx ding, whoosh, sting, tada.
+5. **Dec 20 12:00 · mistletoe_everywhere** · "tag the one who hangs mistletoe everywhere 🌿" · Kat guilty · kitchen fg counter, bg #f7cddc; sticker 🌿 above heads each shot.
+   S1 kitchen: bf: [sighs] babe... another one? kat: [giggles] rules are rules. S2 cut to bedroom 🌿 again, him flat eyes. S3 cut to his mug — 🌿 inside, crash zoom, sting: bf: [shouting] in my COCOA? S4 Kat sweat dart: kat: [nervous laugh] it's festive? S5 he kisses her cheek, blush big, hearts: bf: [softly] ...rules are rules. · sfx pop x3, sting, purr.
+6. **Dec 20 19:30 · meet_her_family** · "when he meets her family for christmas 😅" · him guilty (nervous) · living fg sofa, bg #e4d5f6 · hats: him bowtie.
+   S1 him practicing with bowtie: bf: [nervous laugh] hello, mrs. kat. lovely... house. S2 sweat_big, dart: bf: [nervous] what if your dad hates me? S3 Kat: kat: [giggles] he will. S4 crash zoom, shake, sting, NOOOO. S5 Kat hugs: kat: [softly] kidding. they'll love you. i do. · hearts · sfx boing, sting, gulp, purr.
+7. **Dec 21 12:00 · no_gifts_this_year** · "when she says \"no gifts this year\" 🎁" · Kat guilty · xmas set, bg #f9d9e6, gift props pile up.
+   S1 Kat: kat: [confident] no gifts this year. okay? · bf: [sleepy] okay. S2 Christmas morning: pile of 9 gifts on her side, crash zoom on him: bf: [gasps] babe?! S3 Kat sweat dart: kat: [nervous laugh] those are... for the tree. S4 he pulls one tiny gift, Kat cry: kat: [crying] you said no gifts! bf: [smirk... softly] you said that. · stickers: *no gifts*, *liar*, swoon · sfx ding, sting, tada.
+8. **Dec 21 19:30 · regift** · "when he regifts your gift 🎁" · him guilty · living, bg #ffe3bf · gift prop, Kat holds mug.
+   S1 Kat opens: kat: [excited] a mug! wait... S2 close-up Kat flat eyes: kat: i gave you this mug. S3 crash zoom on him, sweat x3, shake: bf: [nervous laugh] ...great taste? S4 Kat cry, sting. S5 he points inside the mug: two tickets / heart: bf: [softly] look inside. kat: [gasps] date night?! hearts. · sticker *evidence*, *regift?*, ta-da! · sfx whoosh, sting, gulp, tada.
+9. **Dec 22 12:00 · paragraph_text** · "his \"merry xmas\" vs my paragraph 📱" · Kat guilty · night, bg #cad8f3, fg blanket, both hold phone · lesson: texting topics win (types 10 min 1826).
+   S1 Kat typing, phone: kat: [softly] babe, about this year... S2 sticker grows: *message 1/9*, *2/9*... him sleepy zzz. S3 his phone dings, crash zoom on his face: bf: [sleepy] ...that's an essay. S4 Kat sweat: kat: [nervous laugh] it's only nine screens. S5 he types back: sticker "me too ❤️ (all 9)": bf: [softly] read every word. Kat cry happy, hearts. · sfx ding x3, sting, purr.
+10. **Dec 22 19:30 · naughty_or_nice** · "is he naughty or nice? ⏳" · him guilty · xmas, bg #f7cddc · Kat santa hat, laptop screen "list", loading overlay "checking him…".
+   10% kat: [confident] blanket stealing. naughty. (him sweat) · 45% kat: [gasps] ate my cookies?! (crash zoom on him, shake, crumbs) · 80% him: bf: [nervous laugh] i can explain. · 100% Kat flips: kat: [softly] ...warms my paws every night. NICE. hearts. · stickers *naughty*, *NICE* · sfx ding, sting, gulp, tada.
+11. **Dec 23 12:00 · im_your_gift** · "when she says she's your gift 🎀" · Kat guilty (sneaky) · living, bg #e4d5f6, big gift prop, Kat bowtie.
+   S1 him: bf: [sleepy] babe? where are you? S2 huge gift wiggles, boing: bf: [gasps] it's moving. S3 Kat pops out, crash zoom, sparkles: kat: [excited] surprise! i'm your gift! S4 him flat eyes: bf: you ate my gift, didn't you. S5 Kat sweat dart: kat: [nervous laugh] ...i'm still a gift? him hugs: bf: [softly] best one. hearts. · stickers *ta-da!*, *crumbs*, swoon · sfx boing, pop, sting, purr.
+12. **Dec 23 19:30 · dec23_shopper** · "tag the one who shops on dec 23rd 😅" · him guilty · snowy + snow, bg #d5e9cf, clock "dec 23" → "11:58".
+   S1 Kat: kat: [excited] you got my gift, right? bf: [confident] obviously. S2 him alone, sweat_big, clock, cam shake: bf: [whispers] stores close in two minutes. S3 empty bag prop, NOOOO, sting. S4 he holds star (homemade), Kat close-up teary: bf: [softly] i made it. kat: [crying] better than any store. hearts. · sfx ding, sting, whoosh, tada.
+13. **Dec 24 12:00 · tracking_santa** · "tag the one tracking santa all day 🎅" · Kat guilty · night set, bg #cad8f3, Kat phone, him santa hat at end.
+   S1 Kat phone: kat: [excited] he's in paris! S2 clock moves, Kat dart, sweat: kat: [gasps] he's in greenland now! S3 him: bf: [sleepy] babe, it's noon. S4 crash zoom Kat cry: kat: [crying] what if he skips us?! S5 him in santa hat, ding: bf: [softly] ho ho... he didn't. hearts, Kat blush. · sfx ding x2, sting, tada.
+14. **Dec 24 19:30 · christmas_eve_1159** · "me at 11:59pm on christmas eve 🎄" · Kat guilty · night → xmas (lights_on, star_at), clock 11:59→12:00 switch · lesson: "me at 11:59pm" hit 1338 IG.
+   S1 him asleep zzz, clock 11:59: kat: [whispers] babe. babe. one minute. S2 clock switches 12:00, Kat crash zoom sparkles: kat: [shouting] it's christmas! S3 him: bf: [sleepy] ...it's still dark. S4 Kat cry dramatic: kat: [crying] presents don't open themselves! S5 xmas set, lights_on, both santa hats, hearts: bf: [softly] merry christmas, my moon. · sfx ding, whoosh, sting, tada.
 ## Scheduled
 Booked through Thu Dec 17, 19:30. Next empty slot: Fri Dec 18, 12:00 (Waqar travels Dec 18 - Jan 15).
 - Nov 30 19:30 advent · Dec 1 on_read, shake_gift · Dec 2 forgot, cookie_dough · Dec 3 not_cold, xmas_movie · Dec 4 one_more_game, group_chat · Dec 5 wrapping_nap, matching_sweaters · Dec 6 lost_gift, text_from_couch · Dec 7 my_moon, we_need_to_talk · Dec 8 double_text, first_snow · Dec 9 same_order, im_fine · Dec 10 every_story, too_many_lights (12:00 then 19:30 each day). Builders: engine/build_dec1.py, engine/build_dec7.py.
@@ -10,12 +39,14 @@ always late, hangry, falls asleep in movies, steals your food, one more hug, ove
 Unused old topics (ok to reuse as couple skits): full name.
 ## Notes
 - Production setup (one time): environment Network access allows api.elevenlabs.io (done Nov 26); ElevenLabs key goes in the environment variable ELEVENLABS_API_KEY. engine/preflight.py checks both. The key has no user_read permission (fine: TTS works). Render with /usr/local/bin/python3; if PIL import fails, pip install --ignore-installed pillow.
+- Nov 26-Dec 3: top IG = "11:59pm nov 30" (1338), "date night loading" (1315); bottom = "shakes every gift" (124), "black friday" (129). TikTok top = "date night" (829), "wizard" (537); bottom = "sneeze" (118), "send this" (145). Lean: trend formats + sweet payoffs.
 - Nov 23-30: top IG = "always on 1%" (1318), "out partying" (1279); bottom = "black friday" (129), "dad naps" (142). TikTok top = "mom hiding spot" (675), "wizard laptop" (527). Lean: couple skits, loading/send-this formats.
 Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topics win. Halloween saved for Oct 2027.
 - Nov 16-23: top = "types for 10 minutes" (1826), "bad at goodbyes" (1534), "i missed you" (1502); bottom = "bubble wrap", "50 tabs", "POV: cat when sick". Lean: texting + sweet payoffs, "tag the one who…".
 - Nov 19-26: top IG = "types for 10 min" (1827), "bad at goodbyes" (1537), "i missed you" (1503), "always on 1%" (1317); bottom = "mom finds hiding spot" (143), "cat when sick" (135). TikTok all low (53-545). Lean: texting + sweet payoffs, keep "tag the one who…".
 ## Lessons
 - 2026-11-30: couple skits beat solo-cat posts on IG ~6x (evidence: out_partying 1279, send_this 1214, date_night 1126 vs solo dad_naps 142, names_dog 194; YouTube per-post not pulled, baseline median 3.4K).
+- 2026-12-03: trend formats ("me at 11:59pm", loading bar, "while they're out", "send this") and sweet payoffs hit ~3x; christmas-object "tag the one who" skits flop (evidence: nov30_1159 1338, date_night 1315, out_partying 1279 vs shake_gift 124, advent 148, piggyback 181; IG median 376).
 ## Hook bank
 - "my girl at 3am:" → Kat wakes him with a dramatic question
 - "still mad. (gift fails) ...hug wins" → grumpy Kat, he tries everything
@@ -31,3 +62,4 @@ Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topic
 - 2026-11-27 (Fri, rerun 10:20 pm): PRODUCTION done: key in ELEVENLABS_API_KEY works for TTS. Rendered + checked all 21 pending skits, scheduled Nov 30 19:30 → Dec 10 19:30 (one Metricool 502, retried once after 4 min, ok). Booked through Dec 10.
 - 2026-11-30 (Mon): SCRIPT step: 14 skits (Dec 11 12:00 → Dec 17 19:30) in Pending review. 1 lesson, 5 hooks added.
 - 2026-12-01 (Tue): PRODUCTION done: rendered + checked 14 skits (re-framed 2 close-ups where the caption covered Kat's eyes), scheduled Dec 11 12:00 → Dec 17 19:30. Booked through Dec 17.
+- 2026-12-03 (Thu): SCRIPT step: 14 skits (Dec 18 12:00 → Dec 24 19:30) in Pending review. 1 lesson added. Booked through Dec 17.
