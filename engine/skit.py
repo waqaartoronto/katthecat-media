@@ -133,6 +133,15 @@ def prop(d, p, t):
         d.rectangle([x - 12 * s, y - 130 * s, x + 12 * s, y], fill=L.hexc("#e63946"))
     elif k == "phone":
         L._rr(d, [x - 60 * s, y - 110 * s, x + 60 * s, y + 110 * s], 20, L.hexc("#9ec5ff"))
+    elif k == "snowman":
+        for r_, cy_ in ((200 * s, y - 200 * s), (150 * s, y - 520 * s), (115 * s, y - 760 * s)):
+            d.ellipse([x - r_, cy_ - r_, x + r_, cy_ + r_], fill=L.hexc("#ffffff"), outline=INK, width=8)
+        hy = y - 760 * s
+        for sx in (-1, 1):
+            d.polygon([(x + sx * 40 * s, hy - 95 * s), (x + sx * 105 * s, hy - 175 * s), (x + sx * 100 * s, hy - 60 * s)], fill=L.hexc("#ffb7c5"), outline=INK)
+        for sx in (-1, 1):
+            d.ellipse([x + sx * 40 * s - 12 * s, hy - 30 * s, x + sx * 40 * s + 12 * s, hy - 6 * s], fill=INK)
+        d.polygon([(x - 12 * s, hy + 10 * s), (x + 12 * s, hy + 10 * s), (x, hy + 26 * s)], fill=L.hexc("#ff8fab"))
     elif k == "zzz_cloud":
         d.ellipse([x - 160, y - 70, x + 160, y + 70], fill=L.hexc("#ffffff", 220), outline=INK, width=6)
 
