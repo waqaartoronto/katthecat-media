@@ -1,6 +1,21 @@
 # Kat autopilot status
 ## Pending review
-(none)
+Batch 8: 7 skits, Mon Jan 11 19:30 → Thu Jan 14 19:30. Guilty: Kat 4 / him 3. Lines are (who: text). Floor = no fg. January, no Christmas objects.
+
+1. **Jan 11 19:30 · bedtime_questions** · "my girl at bedtime 🌙" · Kat guilty · bedroom fg blanket, bg #cdb4db, clock "11:30pm" · hook: rapid questions (3am = best YouTube of the month; lesson Dec 21).
+   S1 him eyes closed, zzz: bf: [sleepy] night, babe. S2 Kat eyes open, look 1: kat: [whispers] did you lock the door? bf: [sleepy] yes. S3 Kat: [whispers] do fish sleep? bf: [sleepy] eyes open. S4 crash zoom Kat, shake, sweat x3, clock "1:47am": kat: [gasps] what if i forget how to SLEEP?! S5 him paw over her, hearts: bf: [softly] then i'll stay up too. Kat asleep instantly, zzz, his eyes wide open. · stickers *question #1*, *question #46*, *zzz* · sfx pop, ding, sting, purr.
+2. **Jan 12 12:00 · calm_down** · "when he says \"calm down\" 😬" · him guilty · kitchen fg counter, bg #ffe3bf, Kat phone, him mug · hook: quote hook + her moods (lessons Dec 10, Dec 17).
+   S1 Kat bounce, phone: kat: [excited] and THEN she said "k"! S2 him sip, smirk: bf: [sleepy] babe. calm down. S3 silence, crash zoom Kat, eyes flat, ears droop, sting: kat: [whispers] ...what did you say? S4 him sweat x5, shake, gulp, eyes dart: bf: [nervous laugh] i was talking to the MUG. S5 him holds cookie out: bf: [softly] she said "k"?! tell me everything. Kat happy, hearts: kat: [excited] RIGHT?! · stickers *uh oh*, *guilty*, *correct answer*, hehe · sfx pop, sting, gulp, tada.
+3. **Jan 12 19:30 · never_mind** · "when she says \"never mind\" 🙃" · Kat guilty · living fg sofa, bg #e4d5f6, clock "7:00pm" · hook: quote hook + misunderstanding twist.
+   S1 Kat: [softly] babe? bf: [sleepy] yeah? S2 Kat looks away: kat: [sighs] never mind. S3 him, clock "9:30pm", sweat x3, dots: bf: [nervous laugh] was it the dishes? S4 crash zoom him, teary, shake, clock "11:58pm": bf: [shouting] WHAT was it?! S5 Kat blinks, blush big: kat: [giggles] oh. i was gonna say i love you. him collapses to loaf, hearts. · stickers *2 hours later*, *evidence: none*, swoon · sfx pop, ding, sting, boing, purr.
+4. **Jan 13 12:00 · how_he_feels** · "when you ask him how he feels 💬" · him guilty · living fg sofa, bg #d5e9cf, him phone in S5 · hook: relationship-mood topic + sweet payoff.
+   S1 Kat leans in: kat: [softly] how do you feel about us? S2 him blank: bf: [sleepy] good. S3 Kat eyes flat: kat: [sighs] use more words. bf: [nervous laugh] ...good good good. S4 crash zoom Kat, cry, shake, him sweat_big: kat: [crying] i'm dating a THUMBS UP! S5 him holds phone up, ears droop: bf: [softly] i wrote it down. it's nine pages. Kat happy tears, hearts: kat: [sniffles] NINE?! · stickers *words: 1*, *words: 3*, *page 1 of 9* · sfx pop, sting, gulp, tada, purr.
+5. **Jan 13 19:30 · full_name** · "when he uses your full name 😳" · Kat guilty · kitchen fg counter, bg #f7cddc, bag (pink) · hook: texting-style panic + reveal (old unused topic).
+   S1 bf offscreen, Kat with cookie: bf: [confident] katherine. S2 crash zoom Kat, drops cookie, sting: kat: [gasps] my FULL name?! S3 Kat sweat x5, eyes dart, shake: kat: [nervous laugh] is this about your white shirts? S4 him walks in, flat eyes, holds up pink bag, sticker *all pink now*: bf: [sighs] ...what about my shirts? Kat gulp. S5 him with a pink bowtie, smirk: bf: [confident] i was calling you for dinner. pink's my colour. hearts, Kat giggles. · stickers *full name!!*, *guilty*, *all pink now*, ta-da! · sfx sting, gulp, boing, tada.
+6. **Jan 14 12:00 · be_honest** · "when she says \"be honest\" 🎀" · him guilty · bedroom, no fg, bg #f9d9e6 · hook: quote hook + impossible question.
+   S1 Kat with bow, sticker *bow A*: kat: [excited] be honest. this one... S2 same Kat, same bow, sticker *bow B*: kat: [excited] or THIS one? S3 him close-up, sweat x3, look -1 then 1: bf: [whispers] they're the same bow. S4 crash zoom Kat, teary, shake: kat: [gasps] you can't tell?! him gulp, sweat_big. S5 him: bf: [softly] i was looking at you. not the bow. Kat blush big, hearts: kat: [whispers] ...correct. · stickers *bow A*, *bow B*, *it's a trap*, swoon · sfx pop x2, sting, gulp, purr.
+7. **Jan 14 19:30 · wrong_wont_admit** · "when she's wrong but won't admit it 🐧" · Kat guilty · snowy + snow, bg #cad8f3, him phone from S2 · hook: couple-argument dialogue (hook bank Dec 21) + her moods.
+   S1 Kat confident: kat: [confident] penguins can fly. S2 him smirk, phone: bf: [sleepy] babe. they can't. S3 him shows phone, sticker *evidence: 🐧*, crash zoom Kat, sweat x3: kat: [nervous laugh] that one's just shy. S4 Kat shake, cry: kat: [crying] he didn't BELIEVE in himself! S5 him puts phone away, hearts: bf: [softly] you're right. he can fly. kat: [whispers] ...i know they can't. · stickers *fact check*, *evidence: 🐧*, *0 for 1*, hehe · sfx pop, ding, sting, purr.
 
 ## Scheduled
 Booked through Mon Jan 11, 12:00. Next empty slot: Mon Jan 11, 19:30 (Waqar travels Dec 18 - Jan 15).
@@ -20,6 +35,7 @@ Unused old topics (ok to reuse as couple skits): full name.
 - Nov 30-Dec 7: top IG = "matching sweaters" (1372), "11:59pm nov 30" (1340), "date night loading" (1317), "pretends he forgot" (1213); bottom = "shakes every gift" (126), "advent" (150). TikTok top = "date night" (834), "advent" (710); bottom = "xmas movie" (235), "next room" (301). Lean: "when he/she…" + sweet reveal.
 - Dec 3-10: top IG = "matching sweaters" (1374), "we need to talk" (1349), "i'm fine" (1311); bottom = "same order" (173), "not cold" (205). TikTok top = "sweaters" (817), "send this to your moon" (518); bottom = "xmas movie" (235), "same order" (329). Lean: quote hooks + twist, texting.
 - Dec 10-17: top IG = "can't tease back" (1357), "i'm fine" (1334), "warmest hands" (1293); bottom = "ornament" (114), "every story" (120), "pick a tree" (122). TikTok top = "day off" (579), "tease back" (552); bottom = "burnt cookies" (422), "saw gift" (437). Lean: couple moods + quote hooks.
+- Dec 14-21: top IG = "can't tease back" (1364), "gift shopping" (1172); bottom = "christmas spirit loading" (26), "ornament" (114). TikTok top = "saw gift" (651), "packs too much" (596); bottom = "meets her family" (162, only hours old), "burnt cookies" (423). YouTube Nov 30-Dec 18: median 1092 vs 3.4K baseline; top = "3am" (3030), "day off" (2580). Lean: her moods, rapid questions, quote hooks.
 Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topics win. Halloween saved for Oct 2027.
 - Nov 16-23: top = "types for 10 minutes" (1826), "bad at goodbyes" (1534), "i missed you" (1502); bottom = "bubble wrap", "50 tabs", "POV: cat when sick". Lean: texting + sweet payoffs, "tag the one who…".
 - Nov 19-26: top IG = "types for 10 min" (1827), "bad at goodbyes" (1537), "i missed you" (1503), "always on 1%" (1317); bottom = "mom finds hiding spot" (143), "cat when sick" (135). TikTok all low (53-545). Lean: texting + sweet payoffs, keep "tag the one who…".
@@ -29,6 +45,7 @@ Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topic
 - 2026-12-07: "when he/she…" hooks beat "tag the one who…" ~3x on IG, except texting topics (evidence: sweaters 1372, forgot 1213, one_more_game 827 vs not_cold 205, cookie_dough 240, xmas_movie 277; IG median ~450).
 - 2026-12-10: "when she says <quote>" hooks with a misunderstanding twist hit ~2.3x; non-texting "tag the one who" keeps flopping (evidence: we_need_to_talk 1349, im_fine 1311 vs same_order 173, not_cold 205; IG median ~600).
 - 2026-12-17: relationship-mood topics (her moods, double standards, 3am questions) hit ~3x whatever the hook; christmas-object topics flop even with "when he" (evidence: cant_tease_back 1357, im_fine 1334, still_mad 1289 vs ornament 114, tree 122, wishlist 161; IG median 399).
+- 2026-12-21: rapid question/answer skits about her mood are the top 2 on YouTube, ~2.5x (evidence: three_am 3030, day_off 2580 vs median 1092 for Nov 30-Dec 18).
 ## Hook bank
 - "my girl at 3am:" → Kat wakes him with a dramatic question
 - "still mad. (gift fails) ...hug wins" → grumpy Kat, he tries everything
@@ -40,6 +57,11 @@ Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topic
 - "poor innocent me 😇" → sticker list of his crimes, then reveal Kat's crimes
 - "mad at each other but still cuddling" → back-to-back, then paw sneaks over
 - "when you roast your girl" → quick roast ping-pong that ends in a hug
+- "three whole days without a fight. watch this." → peace lasts four seconds
+- "go on. tell her what you did." → he shows Kat the evidence on his phone
+- "i asked him to do ONE thing" → a tiny chore becomes a disaster
+- "me, explaining why i'm right" vs "him, already agreeing" → two-cat argument, he folds fast
+- "this is what he sees when i just woke up" → messy Kat, then his sparkly version
 ## Run log
 - 2026-11-23: moved autopilot to this GitHub task (old chat task had no repo/project access).
 - 2026-11-23 (Mon): SCRIPT step: KAT_STATUS.md seeded; 14 skits written to Pending review (Nov 30 19:30 → Dec 7 12:00).
@@ -57,3 +79,4 @@ Stats lean: "tag the..." hooks beat "POV:"; texting and sweet-relationship topic
 - 2026-12-11 (Fri): PRODUCTION done: rendered + checked 14 skits (shrank long text stickers that ran off screen, moved the 2027 goals list off the faces, closet sticker out from under the caption), scheduled Jan 1 12:00 → Jan 7 19:30. Booked through Jan 7.
 - 2026-12-17 (Thu): SCRIPT step: 7 skits (Jan 8 12:00 → Jan 11 12:00) in Pending review. 1 lesson added. Booked through Jan 7.
 - 2026-12-18 (Fri): PRODUCTION done: rendered + checked 7 skits (moved top stickers to the bottom strip so nothing covers faces or hides under the caption; centred long stickers), scheduled Jan 8 12:00 → Jan 11 12:00. Booked through Jan 11 12:00.
+- 2026-12-21 (Mon): SCRIPT step: 7 skits (Jan 11 19:30 → Jan 14 19:30) in Pending review. 1 lesson, 5 hooks added (claimed the free daily vidIQ credits for the hook search). Trend search had nothing newer than November. Booked through Jan 11 12:00.
