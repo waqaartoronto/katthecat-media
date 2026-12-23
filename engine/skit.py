@@ -133,6 +133,9 @@ def prop(d, p, t):
         d.rectangle([x - 12 * s, y - 130 * s, x + 12 * s, y], fill=L.hexc("#e63946"))
     elif k == "phone":
         L._rr(d, [x - 60 * s, y - 110 * s, x + 60 * s, y + 110 * s], 20, L.hexc("#9ec5ff"))
+    elif k == "shirt":
+        pts = [(-60, -230), (-150, -190), (-190, -90), (-125, -65), (-105, -110), (-105, 0), (105, 0), (105, -110), (125, -65), (190, -90), (150, -190), (60, -230), (0, -195)]
+        d.polygon([(x + a_ * s, y + b_ * s) for a_, b_ in pts], fill=L.hexc(p.get("color", "#ff8fc0")), outline=INK, width=8)
     elif k == "snowman":
         for r_, cy_ in ((200 * s, y - 200 * s), (150 * s, y - 520 * s), (115 * s, y - 760 * s)):
             d.ellipse([x - r_, cy_ - r_, x + r_, cy_ + r_], fill=L.hexc("#ffffff"), outline=INK, width=8)
