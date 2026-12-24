@@ -4,13 +4,42 @@
 - Every video must follow the guide. A daily check looks for mistakes; if you can't meet a rule, say so in the report instead of quietly going back to the old style.
 - From the next SCRIPT run on, every new script is **Kat 3.0**. Read `engine/KAT2_GUIDE.md` in full first: it was rewritten on Dec 24 and overrides older style rules, also those in the task prompt.
 - No more old-style couple skits. The test for each script: "oh my gosh, that's SO her / him / us".
+- The owner can't easily edit the task prompt, so where it still says "Kat 2.0 = couple skits only", "KAT2 couple recipe" or "copy build_example.py", follow this file and the guide. Use `--novoice` first and look at every check picture.
 - Tools: `engine/kat3_lib.py`, `engine/build_k3_example.py`. Old builders (`build_dec*`, `build_jan*`, `build_example.py`) are history: don't copy them.
-- **JANUARY SWAP (owner said yes on Dec 24): new Kat 3.0 videos replace the 28 old `k2_` videos booked Jan 1 12:00 → Jan 14 19:30.**
+- **JANUARY SWAP (owner said yes on Dec 24): new Kat 3.0 videos replace the 28 old videos booked Jan 1 12:00 → Jan 14 19:30.**
   - Batch 1: SCRIPT Thu Dec 24, PRODUCTION Fri Dec 25: **14 videos** for Jan 1 12:00 → Jan 7 19:30. Jan 1 opens the year: strongest idea first, New Year feeling on Jan 1-2, then everyday people.
   - Batch 2: SCRIPT Mon Dec 28, PRODUCTION Tue Dec 29: **14 videos** for Jan 8 12:00 → Jan 14 19:30.
   - How: never delete. After a new mp4 is pushed and its raw URL returns 200, use getScheduledPosts, find the post in that slot, and call updateScheduledPost with its id + uuid: same date, time, providers and settings, only `media`, `text`, `youtubeData.title` and `tiktokData.title` change. One at a time, then read it back. If a new video isn't ready, the old one simply stays, so no slot is ever empty.
-  - Swap only posts whose media file name starts with `k2_` and whose date is Jan 1-14. Leave Dec 24-31 alone.
-  - The topics of swapped-out videos were never posted: they are free to reuse with a fresh 3.0 idea.
+  - Which posts are old: Metricool renames files, so do NOT go by file name. The 28 old posts are these uuids (uuid stays the same after an update, id changes). A post whose text has "send this to them" is already swapped: skip it. Leave Dec 24-31 alone.
+    - 01-01 12:00 | -7777634303360872605 | a random day in each month of us 🗓️
+    - 01-01 19:30 | 4493235212028102366 | when she breaks her resolution on jan 1st 🍪
+    - 01-02 12:00 | -945988897596028122 | when he says "new year new me" 💪
+    - 01-02 19:30 | 2064225236285212373 | tag the one who changes your contact name 📱
+    - 01-03 12:00 | -8428096018980713461 | when he leaves the door open in january 🥶
+    - 01-03 19:30 | -1541183903814890979 | when she says "i'm not jealous" 🙂
+    - 01-04 12:00 | 7803744773147804579 | when he says "i'll cook tonight" 🍳
+    - 01-04 19:30 | 5587118590009296294 | when he finds your old photos 📸
+    - 01-05 12:00 | 5843718604378294406 | when she makes you do a 30 day challenge 💪
+    - 01-05 19:30 | -5537039610097481138 | when she cuts her own bangs ✂️
+    - 01-06 12:00 | 312119158970074704 | when he brings flowers for no reason 💐
+    - 01-06 19:30 | 6323076653033606512 | when she "cleans" before guests come 🧹
+    - 01-07 12:00 | -484186951198946633 | when he uses all the hot water 🚿
+    - 01-07 19:30 | -4278284043513674431 | send this to your person for 2027 💕
+    - 01-08 12:00 | -381615693983497051 | when he tries to act nonchalant 😎
+    - 01-08 19:30 | 4253680649682570306 | when she says "do whatever you want" 🙂
+    - 01-09 12:00 | -7087191689280598583 | when she's mad at you for a dream 😤
+    - 01-09 19:30 | -8478903651409377706 | when he texts "come outside" 📱
+    - 01-10 12:00 | 3143283148152851589 | when she asks "what are you thinking about?" 
+    - 01-10 19:30 | 3330332963639544621 | when she says "i'm not tired" 😴
+    - 01-11 12:00 | -8940755479874943756 | when she says "we need to save money" 💸
+    - 01-11 19:30 | 3739899206582422670 | my girl at bedtime 🌙
+    - 01-12 12:00 | -4101675772224844788 | when he says "calm down" 😬
+    - 01-12 19:30 | 8677400991732025666 | when she says "never mind" 🙃
+    - 01-13 12:00 | -6781610287547266060 | when you ask him how he feels 💬
+    - 01-13 19:30 | -1016583415067750459 | when he uses your full name 😳
+    - 01-14 12:00 | 7691507694237141251 | when she says "be honest" 🎀
+    - 01-14 19:30 | 6423921146337905634 | when she's wrong but won't admit it 🐧
+  - The topics of swapped-out videos were never posted: they are free to reuse with a fresh 3.0 idea (never the same script).
   - Write "SWAP DONE Jan 1-7" / "SWAP DONE Jan 8-14" in the run log. After that, normal work: 7 per run from the next empty slot (Jan 15).
 - In the SCRIPT report, start the table with "Kat 3.0" and give for each video: slot | hook (small / mid / KEY) | who people will tag | Kat's emotion | the gag in one line.
 
