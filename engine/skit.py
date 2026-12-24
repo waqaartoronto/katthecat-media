@@ -1,4 +1,4 @@
-"""Kat 2.0 skit engine: shots + cuts, real camera (zoom/pan over the whole set), foreground sets,
+"""Kat 3.0 skit engine: shots + cuts, real camera (zoom/pan over the whole set), foreground sets,
 props, multiple characters, movement and flips. Reuses the Kat drawing code from loops.py.
 Usage: python3 skit.py skit.json out.mp4"""
 import json, math, subprocess, sys
@@ -6,6 +6,7 @@ import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 import loops as L
+import look3 as K3   # Kat 3.0 look (rooms, light, hook text)
 
 W, H, FPS, SR = L.W, L.H, L.FPS, L.SR
 INK = L.INK
@@ -21,7 +22,10 @@ def pick(states, t):
 
 
 # ---------------------------------------------------------------- sets (background + foreground)
-def set_bg(name, bg):
+def set_bg(name, bg, night=False):
+    if name == "night": name, night = "bedroom", True
+    if name in K3.ROOMS:
+        return K3.room(name, bg, night)
     im = Image.new("RGBA", (W, H), L.hexc(bg))
     d = ImageDraw.Draw(im)
     if name == "kitchen":
@@ -145,6 +149,20 @@ def prop(d, p, t):
         for sx in (-1, 1):
             d.ellipse([x + sx * 40 * s - 12 * s, hy - 30 * s, x + sx * 40 * s + 12 * s, hy - 6 * s], fill=INK)
         d.polygon([(x - 12 * s, hy + 10 * s), (x + 12 * s, hy + 10 * s), (x, hy + 26 * s)], fill=L.hexc("#ff8fab"))
+    elif k in ("tee", "dress"):
+        col, c_, s_ = L.hexc(p.get("color", "#9ec5ff")), math.cos(rot), math.sin(rot)
+        q = lambda P: [(x + (a_ * c_ - b_ * s_) * s, y + (a_ * s_ + b_ * c_) * s) for a_, b_ in P]
+        pts = [(-40, -70), (-96, -38), (-74, 6), (-52, -6), (-52, 76), (52, 76), (52, -6), (74, 6), (96, -38), (40, -70), (0, -52)] if k == "tee" else [(-34, -84), (-22, -20), (-88, 80), (0, 94), (88, 80), (22, -20), (34, -84), (0, -66)]
+        d.polygon(q(pts), fill=col); d.line(q(pts + pts[:2]), fill=INK, width=9, joint="curve")
+        d.line(q([(-50, 22), (50, 22)] if k == "tee" else [(-52, 44), (52, 44)]), fill=(255, 255, 255, 255), width=int(13 * s))
+    elif k == "chips":
+        L._rr(d, [x - 105 * s, y - 300 * s, x + 105 * s, y], 22, L.hexc(p.get("color", "#ff6a4d")))
+        for i in range(-3, 4): d.ellipse([x + i * 30 * s - 30 * s, y - (330 - abs(i) * 6) * s, x + i * 30 * s + 30 * s, y - (282 - abs(i) * 6) * s], fill=L.hexc("#ffd257"), outline=INK, width=6)
+        d.ellipse([x - 70 * s, y - 205 * s, x + 70 * s, y - 85 * s], fill=L.hexc("#fff1c9"), outline=INK, width=6); d.ellipse([x - 36 * s, y - 168 * s, x + 36 * s, y - 120 * s], fill=L.hexc("#ffd257"), outline=INK, width=5)
+    elif k == "fries":
+        n_ = int(L.kf(p.get("n"), t, 7))
+        for i in range(n_): fx = x + (i - 3) * 26 * s; L._rr(d, [fx - 13 * s, y - (250 - (i * 37) % 60) * s, fx + 13 * s, y - 90 * s], 5, L.hexc("#ffd257"))
+        d.polygon([(x - 100 * s, y - 150 * s), (x + 100 * s, y - 150 * s), (x + 78 * s, y), (x - 78 * s, y)], fill=L.hexc("#e8453c"), outline=INK, width=8)
     elif k == "zzz_cloud":
         d.ellipse([x - 160, y - 70, x + 160, y + 70], fill=L.hexc("#ffffff", 220), outline=INK, width=6)
 
@@ -156,7 +174,7 @@ def actor_img(a, t, f, talk=0.0):
         st["mouth"] = "open" if (talk > 0.09 and f % 4 < 3) else ("o" if f % 4 < 2 else st.get("mouth", "w"))
     img = L.draw_cat(a["char"], st, t, f)
     size = int(a.get("size", 900) * L.kf(a.get("grow"), t, 1.0))
-    img = img.resize((size, size), Image.LANCZOS)
+    img = K3.light(img.resize((size, size), Image.LANCZOS))
     flip = pick(a["flip"], t) if a.get("flip") else False
     if flip:
         img = ImageOps.mirror(img)
@@ -205,7 +223,7 @@ def render(sk, out):
         t = fr / FPS
         i = max(j for j in range(len(shots)) if starts[j] <= t)
         sh, ts = shots[i], t - starts[i]
-        key = (sh.get("set", "plain"), sh.get("bg", "#ffe3bf"))
+        key = (sh.get("set", "living"), sh.get("bg", "#ffe3bf"), bool(sh.get("night")))
         if key not in bgs:
             bgs[key] = set_bg(*key)
         world = bgs[key].copy()
@@ -232,13 +250,15 @@ def render(sk, out):
             hop = abs(math.sin(ts * math.pi * 4)) * 40 * L.kf(ac.get("walk"), ts, 0)
             world.alpha_composite(img, (int(x - size / 2), int(gy - 0.80 * size - hop)))
             d = ImageDraw.Draw(world)
-            L.extras(d, st, ts, 1.0, x, gy - 0.29 * size)
+            K3.extras(d, st, ts, x, gy, size)
         if sh.get("snow"):
             for k in range(16):
                 ph = (t * 0.3 + k / 16) % 1
                 x_ = 160 + (k * 97) % 360 + 10 * math.sin(t * 2 + k); y_ = 460 + ph * 360
                 d.ellipse([x_ - 8, y_ - 8, x_ + 8, y_ + 8], fill=L.hexc("#ffffff"))
-        set_fg(d, sh.get("fg"))
+        if sh.get("fg") in K3.FGS:
+            K3.fg(world, sh["fg"], bool(sh.get("night")) or sh.get("set") == "night")
+        d = ImageDraw.Draw(world)
         for p in sh.get("props", []):
             if p.get("t0", 0) <= ts <= p.get("t1", 99):
                 prop(d, p, ts)
@@ -255,21 +275,9 @@ def render(sk, out):
         for stk in sk.get("stickers", []):
             L.sticker(frame, stk, t)
         d = ImageDraw.Draw(frame)
-        if sk.get("caption"):
-            hf = ImageFont.truetype(L.FONT, 106)
-            words, lines, cur = sk["caption"].split(" "), [], ""
-            for w_ in words:
-                test = (cur + " " + w_).strip()
-                if d.textlength(test, font=hf) > W - 120:
-                    lines.append(cur); cur = w_
-                else:
-                    cur = test
-            lines.append(cur)
-            bw = max(d.textlength(l_, font=hf) for l_ in lines)
-            d.rounded_rectangle([(W - bw) / 2 - 40, 352, (W + bw) / 2 + 40, 376 + len(lines) * 122 + 14], 36,
-                                fill=(255, 255, 255, 240), outline=INK, width=6)
-            for k_, l_ in enumerate(lines):
-                d.text(((W - d.textlength(l_, font=hf)) / 2, 376 + k_ * 122), l_, font=hf, fill=INK)
+        if sk.get("hook") or sk.get("caption"):
+            K3.hook(frame, sk.get("hook") or K3.split(sk["caption"]), t, sk.get("hook_up", max(1.4, min(2.6, shots[0]["dur"] - 0.1))), sk.get("hook_color", "#ffd23f"))
+            d = ImageDraw.Draw(frame)
         for ov in sk.get("overlays", []):
             if ov["kind"] == "loading" and ov["t0"] <= t <= ov["t1"]:
                 pct = L.kf(ov["keys"], t, 0)

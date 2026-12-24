@@ -1,3 +1,4 @@
+"""OLD STYLE (Kat 1.5). Kept for history. For new videos copy build_k3_example.py."""
 """Kat 2.0 launch batch: 7 couple skits. Generates voices (ElevenLabs), lays out shots by line length, writes JSONs."""
 import json, os, subprocess, urllib.request
 

@@ -1,50 +1,62 @@
-# Kat 2.0 skit guide (for the autopilot)
+# KAT 3.0 GUIDE (binding, from Dec 24, 2026)
 
-Kat 2.0 = short **couple skits** (10–20 s) starring **Kat** (white girl cat) and **her boyfriend** (cream tomcat, no name yet).
-Kat 1.0 (one cat sitting + 3 quotes) is retired. Never make 1.0 videos again.
+Approved by the owner (Waqar) on Dec 24, 2026. **This replaces the older style rules, including any line in the task prompt that says "Kat 2.0 = couple skits only", "Kat 1.0 is retired", the old "guilty" recipe, or "copy build_example.py".** Schedule, slots, review step, posting steps, safety rules and the learning loop in the task prompt stay the same.
+(The file keeps its old name because the task prompt looks for it.)
 
-## Characters (exact dicts — never change)
-- Kat: `{"color":"#ffffff","inner":"#ffb7c5"}` — voice ElevenLabs `g4hzXZZhL5vwjYdqQDDM`, model `eleven_v4`. Emotional, dramatic, sweet.
-- Boyfriend: `{"male":true,"color":"#f3e2c4","inner":"#d6bf98","brow_col":"#8a6a40","eye_style":"sleepy","nose_col":"#8a6a40","big_nose":true}`
-  — voice ElevenLabs **Will** `bIHbv24MWmeRgasZH58o`. Chill, sleepy, smirky, secretly sweet. Default mouth `smirk`. Size ~15% bigger than Kat.
-- Speak about him as "him"/"babe" until Waqar picks a name.
+## The one test for every script
+The viewer must think **"oh my gosh, that's SO her / him / us / my mom"** and tag or send it. If you can't name the exact person someone would tag, throw the idea away.
+Kat IS that person. She is a personality everybody knows, drawn as a cute white cat.
 
-## Story recipe (every skit)
-1. **Setup** (who wants what) → 2. **Problem / accusation** → 3. **Guilty reaction** (look away, wobble mouth, gulp) →
-4. **Escalation** (sweat drops multiply, eyes dart, camera pushes in + shakes, evidence appears) → 5. **Save / payoff** (ta-da, hearts).
-- **Alternate who's guilty**: roughly half the skits Kat is the guilty one, half him.
-- Kat's reactions are **dramatic**: crash zoom, `eyes:"cry"` tear rivers, `shake`, "NOOOO"-style sticker, `sting` sfx.
-- Hooks (caption box) point at a person: "tag the one who…", "when he/she…", "POV:…", "send this to your person". Max 1 POV per batch. Caption ≤ ~50 chars.
-- Lines are short (≤ ~8 words), lowercase, with ElevenLabs tags: [gasps] [giggles] [sniffles] [crying] [sighs] [whispers] [excited] [nervous laugh] [sleepy] [confident] [softly] [shouting] [yawns].
-- Mix it up across a batch: different sets, backgrounds, props, hats, seasons, and **current trends** (search the web each run for 1–2 trending formats/sounds/memes of the week; copy the format/idea, never copyrighted songs, characters or other creators' jokes).
-- Seasonal calendar: Dec = Christmas (santa hats, xmas set, gifts, first snow, cocoa), New Year's Eve countdown; Jan = resolutions, gym, cold; Feb = Valentine's (big one for a couple page); Oct = Halloween costumes.
+## Who we play (rotate; never the same group twice in a row; max 3 couple videos per 7)
+- girlfriend / boyfriend · best friend · siblings · mom · dad · coworker · roommate · "your cat" (POV)
+- personality types: always hungry, always sleepy, cries at everything, scaredy-cat, dramatic, jealous, always late, overthinker, never texts back, cleans when angry, can't keep a secret, the planner, the loud one, always cold
+- celebrations: birthdays, weddings, payday, Friday, exams, holidays and festivals of all kinds. Look up the real date first. Early 2027: New Year, Lunar New Year, Valentine's, Ramadan and Eid, Holi, Easter, Mother's Day. Keep religious ones warm and respectful (food, family, waiting for the sunset); never joke about the faith.
+Mix per 7 videos: 4-5 "tag the …", 1-2 "POV: your cat / your mom …", 0-1 "send this to …".
 
-## Engine
-- `engine/loops.py` (character drawing, sfx, stickers) + `engine/skit.py` (shots, camera, sets, props, voices, lip-sync).
-- Render: `cd engine && python3 skit.py <skit.json> <out.mp4>` (~35 s per skit). Needs pillow numpy soundfile + ffmpeg, font `fonts/Gaegu-Bold.ttf` next to loops.py (download from google/fonts ofl/gaegu).
-- `engine/build_example.py` is the Nov 20 launch batch builder: copy its helpers (`voice`, `build`, `cam`, `kat`, `bf`) — it generates voices, lays out shots by line length, writes the JSON. Key from `~/.kat/key` (never print/commit).
+## What already worked (learn the shape, never repeat the topic)
+YouTube, up to Nov 26: "POV: your cat when you're sick" 32K · "POV: your cat when you vacuum" 32K · "tag the one who reads the ending first" 27K · "when mom says clean your room" 27K · "tag the person who fixes your bad days" 25K and 110 shares · "tag the one who steals your food" 17K · "tag the friend who brings snacks" 14K · "when your mom says we'll see" 13K.
+Why: one tiny true habit, instantly understood, cute, a little teasing or very sweet.
+Couple skits from Nov 27 on: median 1.1K on YouTube, none over 3.2K. Talky two-cat scenes on a plain wall do not work.
 
-### Skit JSON
-`{"caption", "mood":"sweet", "music_level":0.28, "shots":[...], "voices":[{"file","t","who"}], "stickers":[...], "sfx":[...], "overlays":[...]}`
-Each shot: `dur`, `set`, `bg`, optional `fg`, `cam`, `actors`, `props`, `props_back`, `snow`, `lights_on`, `star_at`.
-- **sets**: `kitchen`, `living`, `bedroom`, `night` (dark window + moon), `snowy` (use with `"snow":true`), `xmas` (tree + gifts; `lights_on`/`star_at` = seconds into shot).
-- **fg** (foreground hiding lower bodies): `counter` (top y≈1390; cats at y≈1440–1450), `sofa`, `blanket`. No fg → cats sit on floor at y≈1600.
-- **bg colours**: #f7cddc #f9d9e6 #d5e9cf #cad8f3 #ffe3bf #e4d5f6 #cdb4db.
-- **actor**: `{char, who:"kat"|"bf", x:[[t,v]], y:[[t,v]], size, states:[[t,{pose,eyes,mouth,...}]]}` (x/y keyframes allow walking, leaning, piggyback).
-  - Two-shot defaults: Kat x≈330, him x≈780. Floor: Kat size 950, him 1100. Counter: Kat 1000 y 1450, him 1150 y 1440.
-  - Head centre ≈ y − 0.8·size + 0.436·size (use for close-ups: zoom 2.1–2.5 on that point).
-- **state keys**: pose sit|loaf|lie · eyes open|happy|closed|teary|cry|flat|squeeze · mouth w|open|o|sad|wobble|smirk ·
-  look −1..1 · ears −1 (droop) · shake/bounce/wiggle 0–1.5 · blush "big" (Kat only) · extras [hearts, sparkles, zzz, dots, rain, sweat, sweat_big] ·
-  hold heart|flower|cookie|phone|mug|star|gift · hat santa|wizard · bowtie true.
-- **props**: cookie, half_cookie, crumbs, plate, jar (`empty`), cookie_tray, bag (`color`), laptop (`screen`), clock (`text`,`text2`,`switch`), gift, phone, zzz_cloud — all with x/y/s keyframes and optional t0/t1.
-- **cam**: `{"zoom":[[t,z]],"x":[[t,v]],"y":[[t,v]],"shake":[[t,0..1.2]]}` — crash zoom = jump zoom 1.0→2.4 in 0.25 s.
-- **stickers** (screen space, global time): `{text,t0,t1,x,y,size,color,rot}` — sound words like *sweating*, *guilty*, *evidence*, ta-da!, NOOOO, hehe, swoon.
-- **sfx**: pop, boing, crunch, purr, ding, whoosh, sting (dramatic), gulp, tada.
-- **overlays**: `{"kind":"loading","label","t0","t1","keys":[[t,pct]]}` (loading-bar trend).
+## Shape of every video: 7-11 seconds, hard limit 12
+1. **OPENING (0-1.7 s), use `opening(...)`:** big close-up of Kat, HER EMOTION IS THE STAR and fits the joke. Hook text stacked above her. Her voice starts in the first second.
+2. **ONE gag you can see:** something moves, breaks, piles up, disappears, or time passes. Fast cuts (0.4-1.5 s). No scene where nothing happens for more than 1.5 s.
+3. **Big reaction** (`crash()` zoom) with her voice.
+4. **Punchline** (1-1.5 s) that loops back to the first frame.
 
-## Checks before scheduling
-Grab 4 frames per video (ffmpeg) and look: faces not covered, caption readable, nothing drawn over faces, props make sense
-(e.g. an "empty" jar is empty). Fix and re-render rather than post a broken video.
+## Hook text: hook=(small, mid, KEY)
+- small = "tag the one" / "tag the friend" / "send this to" / "POV:". Always small.
+- mid = the middle words. KEY = the 1-2 words that carry the joke, max about 12 letters, shown huge in yellow.
+- Good: ("tag the one", "who's ready in", "5 minutes") · ("tag the one", "who's scared of", "everything") · ("tag the friend", "who cries at", "ads") · ("POV:", "your cat hears", "cheese")
+- "tag" is never the big word. The engine stacks it, then shrinks it to the top. Keep faces below y 640 in the opening.
 
-## Production preflight
-Run `python3 engine/preflight.py` before any voice work. The key comes from env `ELEVENLABS_API_KEY` (set once in the cloud environment's settings), else `~/.kat/key`. On PREFLIGHT FAIL: stop, push-notify the printed line, change nothing.
+## Voice: keep it, people love how Kat talks
+- Every video has Kat's voice: 1-3 short lines, max about 7 words each, max 130 characters in total per video (stay under 11K ElevenLabs credits a month; stop and report if a run would pass that).
+- Kat: `g4hzXZZhL5vwjYdqQDDM`, model `eleven_v4`. Emotional, dramatic, sweet. Tags: [gasps] [giggles] [sniffles] [crying] [sighs] [whispers] [excited] [nervous laugh] [sleepy] [softly] [shouting] [yawns].
+- Biscuit (boyfriend, also plays "him", dad or brother): voice Will `bIHbv24MWmeRgasZH58o`. A guest, in at most 3 of 7 videos, max 1 line each.
+
+## Characters: never redesign them
+Kat = original white cat, Biscuit = original cream tomcat (`KAT` and `BF` in kat3_lib.py). `look3.py` only adds soft light. Don't add new outlines, fur or eyes.
+
+## Look
+- **Never the same room twice in a row; at least 5 different rooms per 7 videos; change `bg` (wall colour) every time.**
+- `set`: bedroom, kitchen, living, office, bathroom, park, street, cafe. Add `night=True` for night. Older sets still work: xmas (`lights_on`, `star_at`), snowy (`snow=True`).
+- `bg`: #f9d9e6 pink · #ffe3bf peach · #d5e9cf green · #cad8f3 blue · #e4d5f6 lilac · #fff0b8 yellow · #c9ece4 mint.
+- `fg` (front furniture): counter, blanket, sofa, desk. With one, put cats at y about 1450-1500; without, y about 1620.
+- props: tee, dress (`color`, `rot`), chips, fries (`n` = how many are left), cookie, half_cookie, crumbs, plate, jar (`empty`), cookie_tray, bag, laptop, clock (`text`,`text2`,`switch`), gift, phone, shirt, snowman, zzz_cloud. All take x/y/s keyframes and t0/t1. You may add ONE simple new prop per batch to `prop()` in skit.py (flat colour, INK outline 8 px).
+- Don't overkill: one room and one idea per video.
+
+## How to build
+- Copy `engine/build_k3_example.py` to `build_<mon><day>.py`. It uses `kat3_lib.py`: `opening`, `kat`, `bf`, `cam`, `crash`, `build`, `K`.
+- First run `python3 build_<x>.py --novoice` (free) and LOOK at every `out/k3_<slug>_check.png`. Fix, then run without the flag to make the voices. Fonts are in `engine/assets/`; Gaegu is optional. Needs pillow, numpy, soundfile, ffmpeg.
+- states: pose sit|loaf|lie · eyes open|happy|closed|teary|cry|flat|squeeze · mouth w|open|o|sad|wobble|smirk · look -1..1 · ears -1 (droop) · shake/bounce/wiggle 0-1.5 · blush "big" · hat santa|wizard · bowtie true or a colour · hold heart|flower|cookie|phone|mug|star|gift · extras [sweat, sweat_big, sparkles, hearts, zzz, dots, rain].
+- stickers: (text, t0, t1, x, y, colour, size, rot). sfx: (t, kind, volume), kinds pop, boing, crunch, purr, ding, whoosh, sting, gulp, tada.
+- Check every video: emotion clear with the sound off; hook readable in 1 second; nothing covers a face; something moves every 1.5 s; the ending loops; under 12 s.
+
+## Quantity and posting
+- Stay at 14 a week: 7 per SCRIPT run (Mon and Thu), both daily slots. If usage or quality slips, make fewer good ones and say so in the report.
+- mp4 path: `YYYY-MM/k3_<slug>.mp4`.
+- Post text: the hook as one sentence + emoji + one fun line + **"send this to them 💌"** + #katthecat #catcartoon #relatable #tagafriend #fyp + 1-2 fitting tags. Use #couplegoals only on couple videos.
+
+## Learning loop: YouTube first
+YouTube has almost all the followers, so judge hits and flops by YouTube views and shares, then Instagram shares. Compare Kat 3.0 videos with 3.7K (the old median). Tag each post in the log with who it plays (gf, bf, friend, sibling, mom, dad, coworker, cat, type, festival) and lean toward the winners, max 3 of one kind per 7.

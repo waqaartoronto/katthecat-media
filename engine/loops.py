@@ -8,7 +8,11 @@ import os
 W, H, FPS, SR = 1080, 1920, 30, 44100
 SS = 2                      # supersample factor for the character layer
 INK = (43, 38, 41, 255)
-FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Gaegu-Bold.ttf")
+_D = os.path.dirname(os.path.abspath(__file__))
+BOLD = os.path.join(_D, "assets", "LilitaOne-Regular.ttf")   # Kat 3.0 font, in the repo
+FONT = os.path.join(_D, "fonts", "Gaegu-Bold.ttf")
+if not os.path.exists(FONT):
+    FONT = BOLD
 
 
 def hexc(h, a=255):
@@ -516,14 +520,20 @@ def sticker(frame, s, t):
     k_in = min(1, (t - s["t0"]) / 0.18)
     k_out = min(1, (s["t1"] - t) / 0.18)
     sc = (0.4 + 0.75 * ease(k_in) - 0.15 * (1 - k_out)) * (1 + 0.04 * math.sin(t * 14))
-    f_ = ImageFont.truetype(FONT, int(s.get("size", 96) * sc) + 1)
-    tmp = Image.new("RGBA", (900, 400), (0, 0, 0, 0))
+    size = s.get("size", 96)
+    fit = ImageFont.truetype(BOLD, 100).getlength(s["text"]) * size / 100
+    if fit > 960:                       # long text shrinks to fit the screen
+        size *= 960 / fit
+    f_ = ImageFont.truetype(BOLD, int(size * sc) + 1)
+    tmp = Image.new("RGBA", (1300, 400), (0, 0, 0, 0))
     td = ImageDraw.Draw(tmp)
     tw = td.textlength(s["text"], font=f_)
-    td.text(((900 - tw) / 2, 120), s["text"], font=f_, fill=hexc(s.get("color", "#ffd23f"), int(255 * k_out)),
-            stroke_width=8, stroke_fill=INK[:3] + (int(255 * k_out),))
+    td.text(((1300 - tw) / 2, 120), s["text"], font=f_, fill=hexc(s.get("color", "#ffd23f"), int(255 * k_out)),
+            stroke_width=max(6, int(size * .09)), stroke_fill=INK[:3] + (int(255 * k_out),))
     tmp = tmp.rotate(s.get("rot", 0) + 4 * math.sin(t * 6), resample=Image.BICUBIC)
-    frame.alpha_composite(tmp, (int(s["x"] - 450), int(s["y"] - 200)))
+    ox, oy = int(s["x"] - 650), int(s["y"] - 200)
+    tmp = tmp.crop((max(0, -ox), max(0, -oy), tmp.width, tmp.height))
+    frame.alpha_composite(tmp, (max(0, ox), max(0, oy)))
 
 
 def sfx_track(n, events):
