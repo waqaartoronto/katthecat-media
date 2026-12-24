@@ -1,10 +1,17 @@
 # Kat autopilot status
 
-## ⭐ KAT 3.0 STARTS NOW (owner approved, Dec 24, 2026)
+## ⭐ KAT 3.0 IS THE STANDARD (owner approved, Dec 24, 2026)
+- Every video must follow the guide. A daily check looks for mistakes; if you can't meet a rule, say so in the report instead of quietly going back to the old style.
 - From the next SCRIPT run on, every new script is **Kat 3.0**. Read `engine/KAT2_GUIDE.md` in full first: it was rewritten on Dec 24 and overrides older style rules, also those in the task prompt.
 - No more old-style couple skits. The test for each script: "oh my gosh, that's SO her / him / us".
 - Tools: `engine/kat3_lib.py`, `engine/build_k3_example.py`. Old builders (`build_dec*`, `build_jan*`, `build_example.py`) are history: don't copy them.
-- Already booked posts (to Jan 14) stay as they are. The first Kat 3.0 batch starts at the next empty slot.
+- **JANUARY SWAP (owner said yes on Dec 24): new Kat 3.0 videos replace the 28 old `k2_` videos booked Jan 1 12:00 → Jan 14 19:30.**
+  - Batch 1: SCRIPT Thu Dec 24, PRODUCTION Fri Dec 25: **14 videos** for Jan 1 12:00 → Jan 7 19:30. Jan 1 opens the year: strongest idea first, New Year feeling on Jan 1-2, then everyday people.
+  - Batch 2: SCRIPT Mon Dec 28, PRODUCTION Tue Dec 29: **14 videos** for Jan 8 12:00 → Jan 14 19:30.
+  - How: never delete. After a new mp4 is pushed and its raw URL returns 200, use getScheduledPosts, find the post in that slot, and call updateScheduledPost with its id + uuid: same date, time, providers and settings, only `media`, `text`, `youtubeData.title` and `tiktokData.title` change. One at a time, then read it back. If a new video isn't ready, the old one simply stays, so no slot is ever empty.
+  - Swap only posts whose media file name starts with `k2_` and whose date is Jan 1-14. Leave Dec 24-31 alone.
+  - The topics of swapped-out videos were never posted: they are free to reuse with a fresh 3.0 idea.
+  - Write "SWAP DONE Jan 1-7" / "SWAP DONE Jan 8-14" in the run log. After that, normal work: 7 per run from the next empty slot (Jan 15).
 - In the SCRIPT report, start the table with "Kat 3.0" and give for each video: slot | hook (small / mid / KEY) | who people will tag | Kat's emotion | the gag in one line.
 
 ## Pending review

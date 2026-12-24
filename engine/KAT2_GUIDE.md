@@ -54,7 +54,7 @@ Kat = original white cat, Biscuit = original cream tomcat (`KAT` and `BF` in kat
 - Check every video: emotion clear with the sound off; hook readable in 1 second; nothing covers a face; something moves every 1.5 s; the ending loops; under 12 s.
 
 ## Quantity and posting
-- Stay at 14 a week: 7 per SCRIPT run (Mon and Thu), both daily slots. If usage or quality slips, make fewer good ones and say so in the report.
+- Stay at 14 a week: 7 per SCRIPT run (Mon and Thu), both daily slots. (Exception: the January swap in KAT_STATUS.md, 14 per run for two batches.) If usage or quality slips, make fewer good ones and say so in the report.
 - mp4 path: `YYYY-MM/k3_<slug>.mp4`.
 - Post text: the hook as one sentence + emoji + one fun line + **"send this to them 💌"** + #katthecat #catcartoon #relatable #tagafriend #fyp + 1-2 fitting tags. Use #couplegoals only on couple videos.
 
