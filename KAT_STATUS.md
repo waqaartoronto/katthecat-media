@@ -44,7 +44,175 @@
 - In the SCRIPT report, start the table with "Kat 3.0" and give for each video: slot | hook (small / mid / KEY) | who people will tag | Kat's emotion | the gag in one line.
 
 ## Pending review
-(none)
+**KAT 3.0 · January swap batch 1 (14 videos, Jan 1 12:00 → Jan 7 19:30).** These REPLACE the old posts in the same slots (uuid list above); nothing is added or deleted. Written 2026-12-24. All: 7-11 s, opening close-up → gag → crash() → loop. Build file: `engine/build_k3_jan1.py`, mp4 `2027-01/k3_<slug>.mp4`. New prop this batch: `pillow`.
+
+### 1. Fri Jan 1 12:00 · my_year
+- Plays: type: the optimist · Emotion: huge hope, then instant heartbreak
+- Hook: tag the one / who says this is / **MY YEAR**
+- Room: street night · bg #e4d5f6 lilac
+- 1 Opening, Kat: "[excited] this is MY year!"
+- 2 Gag: 4 cuts of .5 s, clock prop on screen all the time: 12:00 party bow, sparkles → 12:01 phone falls and lands → 12:02 cookie snaps to half_cookie → 12:03 rain on her head
+- 3 Crash zoom, Kat: "[crying] it's been THREE minutes!"
+- 4 Punchline: happy again, sticker "ok 2028 is my year" → loops
+- Props and sfx: clock, phone, cookie, half_cookie · sfx pop, crunch, sting, ding
+- Post: tag the one who says this is my year · 2027 lasted three minutes. ✨ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #newyear #2027
+- Why: quote hook + one true habit
+
+### 2. Fri Jan 1 19:30 · cat_diet
+- Plays: your cat · Emotion: betrayed
+- Hook: POV: / your cat when you start a / **DIET**
+- Room: kitchen (counter) · bg #d5e9cf green
+- 1 Opening, Kat: "[gasps] what do you mean, WE?"
+- 2 Gag: 4 cuts: full cookie_tray → plate with one cookie → half_cookie → crumbs; her eyes get bigger, ears drop each cut
+- 3 Crash zoom, Kat: "[crying] but i was BORN round!"
+- 4 Punchline: hugs the cookie jar, sticker "your diet. not mine."
+- Props and sfx: cookie_tray, plate, cookie, half_cookie, crumbs, jar · sfx pop x4, sting, purr
+- Post: POV: your cat when you start a diet · nobody asked the cat. 🥗 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #newyearsresolution #catsoftiktok
+- Why: 'POV: your cat' = best YouTube format
+
+### 3. Sat Jan 2 12:00 · plans_cancelled
+- Plays: best friend · Emotion: fake sad, badly hiding joy
+- Hook: tag the friend / who's happy when plans get / **CANCELLED**
+- Room: bedroom · bg #cad8f3 blue
+- 1 Opening, Kat: "[sniffles] oh nooo... so sad..."
+- 2 Gag: phone buzzes in; 3 fast cuts: party bow flies off → blanket up → chips bag lands; mouth goes sad → smirk → giant smile
+- 3 Crash zoom, Kat: "[shouting] FREEDOM!"
+- 4 Punchline: loaf under blanket, happy, sticker "maybe next year"
+- Props and sfx: phone, chips, fg blanket · sfx ding, whoosh, pop, tada
+- Post: tag the friend who's happy when plans get cancelled · she was dressed for four minutes. 🛌 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #introvert #bestfriend
+- Why: trait hook, fake-sad opening face
+
+### 4. Sat Jan 2 19:30 · good_gift_bag
+- Plays: mom · Emotion: pure panic over paper
+- Hook: POV: / your mom sees a good / **GIFT BAG**
+- Room: living · bg #ffe3bf peach
+- 1 Opening, Kat: "[gasps] don't RIP it!"
+- 2 Gag: 5 cuts of .45 s: bags pile up around her (3 → 6 → 10 → 15 → 20, all colours), day turns to night
+- 3 Crash zoom, Kat: "[softly] this one is from 2009..."
+- 4 Punchline: hugs a bag, sparkles, sticker "we can reuse it"
+- Props and sfx: bag x20 (many colours) · sfx pop each cut, ding
+- Post: POV: your mom sees a good gift bag · the bag has been to 9 birthdays. 🛍️ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #momsoftiktok #momlife
+- Why: mom worked twice on YouTube (27K, 13K)
+
+### 5. Sun Jan 3 12:00 · thermostat
+- Plays: dad · Emotion: suspicious, can FEEL it
+- Hook: tag the dad / who guards the / **THERMOSTAT**
+- Room: kitchen · bg #fff0b8 yellow
+- 1 Opening, Kat: "[gasps] who touched it?!"
+- 2 Gag: clock prop is the thermostat: 19° → 20° → 23°; each step her head snaps look -1 / 1 / centre and she slides closer
+- 3 Crash zoom, Kat: "[shouting] put on a SWEATER!"
+- 4 Punchline: arms-crossed flat face beside 19°, sticker "back to 19. forever."; she shivers
+- Props and sfx: clock (text 19°, 23°), bowtie blue · sfx ding x3, sting, boing
+- Post: tag the dad who guards the thermostat · he felt it from the garage. 🌡️ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #dadsoftiktok #winter
+- Why: one tiny true January habit
+
+### 6. Sun Jan 3 19:30 · too_many_pillows
+- Plays: girlfriend (couple) · Emotion: proud, not sorry
+- Hook: tag the girlfriend / with way too many / **PILLOWS**
+- Room: bedroom night · bg #f9d9e6 pink
+- 1 Opening, Kat: "[excited] just one more!"
+- 2 Gag: 5 cuts: pillows stack up, Biscuit gets pushed further to the edge each cut until only ears and eyes show. Biscuit: "where do i sleep?"
+- 3 Crash zoom, Kat: "[giggles] on the floor, silly!"
+- 4 Punchline: Kat asleep on a mountain, sticker "he has 4 cm", one more pillow drops
+- Props and sfx: NEW PROP pillow (colour, rot), bf · sfx pop x5, boing, purr
+- Post: tag the girlfriend with way too many pillows · he sleeps on 4 cm of bed. 🛏️ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #couplegoals #girlfriend
+- Why: couple slot 1 of 7; visible pile gag
+
+### 7. Mon Jan 4 12:00 · still_on_vacation
+- Plays: coworker · Emotion: empty stare, fake smile
+- Hook: tag the coworker / who's mentally still on / **VACATION**
+- Room: office (desk) · bg #c9ece4 mint
+- 1 Opening, Kat: "[nervous laugh] good morning..."
+- 2 Gag: laptop open, sticker email counter 12 → 240 → 847 in fast cuts; santa hat still on, sweat grows
+- 3 Crash zoom, Kat: "[crying] eight hundred EMAILS?!"
+- 4 Punchline: laptop gone, face on desk asleep, sticker "back in july"
+- Props and sfx: laptop, mug, hat santa · sfx ding x3, sting, whoosh
+- Post: tag the coworker who's mentally still on vacation · first monday back. pray for her. 💻 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #mondaymood #worklife
+- Why: posted on the real first Monday back
+
+### 8. Mon Jan 4 19:30 · telling_mom
+- Plays: sibling · Emotion: shocked, a little too happy
+- Hook: tag the sibling / who always says / **TELLING MOM**
+- Room: kitchen · bg #ffe3bf peach
+- 1 Opening, Kat: "[gasps] i'm telling MOM!"
+- 2 Gag: Biscuit caught with one cookie; whip to Kat; 3 cuts reveal: crumbs on the counter → empty jar behind HER → half_cookie in her paw. Biscuit: "you ate nine."
+- 3 Crash zoom, Kat: "[whispers] okay... nobody tells mom."
+- 4 Punchline: both sit very straight, innocent, sticker "we saw nothing"
+- Props and sfx: jar (empty), half_cookie, crumbs, bf (brother) · sfx crunch, sting, gulp
+- Post: tag the sibling who always says telling mom · case closed. nobody saw anything. 🍪 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #siblings #brothersandsisters
+- Why: blame twist, solo Kat is the culprit
+
+### 9. Tue Jan 5 12:00 · bathroom_guard
+- Plays: your cat · Emotion: very serious bodyguard
+- Hook: POV: / your cat when you go to the / **BATHROOM**
+- Room: bathroom, then living night (door closed) · bg #cad8f3 blue
+- 1 Opening, Kat: "[whispers] i'm here to protect you."
+- 2 Gag: 3 cuts, each time she is closer to the camera, never blinking; then cut to the dark room, sticker "door: closed"
+- 3 Crash zoom, Kat: "[crying] let me IN!"
+- 4 Punchline: back in the bathroom, bored loaf, voice "okay. i want out."
+- Props and sfx: sfx pop, boing x3, sting
+- Post: POV: your cat when you go to the bathroom · privacy? never heard of her. 🚪 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #catlife #catsoftiktok
+- Why: 'POV: your cat' + true cat logic
+
+### 10. Tue Jan 5 19:30 · sorry_to_everything
+- Plays: best friend · Emotion: guilty and very sweet
+- Hook: tag the friend / who says sorry to / **EVERYTHING**
+- Room: cafe · bg #f9d9e6 pink
+- 1 Opening, Kat: "[gasps] oh no, sorry!"
+- 2 Gag: 3 bumps, one per cut: phone tips over → bag falls → cookie rolls off the plate; she bows to each, sweat, bounce
+- 3 Crash zoom, Kat: "[crying] i'm so sorry, little cookie!"
+- 4 Punchline: half_cookie in paw, blush, sticker "sorry (yum)"
+- Props and sfx: phone, bag, cookie, half_cookie, plate · sfx boing x3, crunch, ding
+- Post: tag the friend who says sorry to everything · she said sorry to the door too. 🥺 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #bestfriend #bestie
+- Why: personality trait, tag-a-friend
+
+### 11. Wed Jan 6 12:00 · dishes_soaking
+- Plays: roommate · Emotion: calm, lying
+- Hook: tag the roommate / whose dishes are / **SOAKING**
+- Room: kitchen (counter) · bg #d5e9cf green
+- 1 Opening, Kat: "[softly] they're soaking."
+- 2 Gag: plates stack higher: day 1 → day 3 → day 6 → day 9 (sticker), room flips day / night each cut, tower starts to wobble
+- 3 Crash zoom, Kat: "[shouting] the plate MOVED!"
+- 4 Punchline: tower gone, one clean plate, sparkles, sticker "now the pan is soaking"
+- Props and sfx: plate x12 · sfx pop x4, sting, boing
+- Post: tag the roommate whose dishes are soaking · day nine. the plates have names now. 🍽️ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #roommates #cleaning
+- Why: time-passes gag, visible pile
+
+### 12. Wed Jan 6 19:30 · cant_find_anything
+- Plays: boyfriend (couple) · Emotion: tired love, flat eyes
+- Hook: tag the boyfriend / who can't find / **ANYTHING**
+- Room: living (sofa) · bg #fff0b8 yellow
+- 1 Opening, Kat: "[sighs] it's right there."
+- 2 Gag: Biscuit looks left, right, up; the chips bag next to him gets bigger every cut (s 1 → 1.6 → 2.4). Biscuit: "babe, we're out of chips!"
+- 3 Crash zoom, Kat: "[shouting] LOOK DOWN!"
+- 4 Punchline: he hugs the chips, amazed, Kat flat, sticker "it wasn't there before"
+- Props and sfx: chips (s keyframes), bf · sfx boing x3, sting, tada
+- Post: tag the boyfriend who can't find anything · it was never lost. 👀 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #couplegoals #boyfriend
+- Why: couple slot; object grows = gag works muted
+
+### 13. Thu Jan 7 12:00 · googles_symptoms
+- Plays: type: overthinker · Emotion: worried, teary
+- Hook: tag the one / who googles their / **SYMPTOMS**
+- Room: bedroom night · bg #e4d5f6 lilac
+- 1 Opening, Kat: "[sniffles] i sneezed once..."
+- 2 Gag: laptop in front, screen colour flips blue → yellow → red in fast cuts; her eyes grow, blanket climbs up, sweat_big
+- 3 Crash zoom, Kat: "[crying] i have THREE days left!"
+- 4 Punchline: happy, holding a flower, tiny sneeze shake, sticker "it was the flower"
+- Props and sfx: laptop (screen), hold flower, fg blanket · sfx pop x3, sting, boing, ding
+- Post: tag the one who googles their symptoms · one sneeze, forty tabs. 🤧 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #overthinker #dramatic
+- Why: personality trait + dramatic Kat
+
+### 14. Thu Jan 7 19:30 · proud_of_you
+- Plays: anyone you love · Emotion: soft, eyes shining
+- Hook: send this to / someone you're so / **PROUD OF**
+- Room: park, day to night · bg #c9ece4 mint
+- 1 Opening, Kat: "[softly] hey. come here."
+- 2 Gag: one gift per cut, she steps closer each time: flower → star → heart, sky turns to night, hearts pop
+- 3 Crash zoom, Kat: "[sniffles] i'm so proud of you!"
+- 4 Punchline: soft zoom, big blush hug face, sticker "yes, you."
+- Props and sfx: hold flower / star / heart, extras hearts, sparkles · sfx pop x3, purr, tada
+- Post: send this to someone you're so proud of · they need to hear it today. 💛 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #proudofyou #bekind
+- Why: 'send this to' had the most YouTube shares (3) in Dec
 
 ## Scheduled
 Booked through Thu Jan 14, 19:30. Next empty slot: Fri Jan 15, 12:00 (Waqar travels Dec 18 - Jan 15).
@@ -67,6 +235,7 @@ Unused old topics (ok to reuse as couple skits): (none left).
 - Dec 3-10: top IG = "matching sweaters" (1374), "we need to talk" (1349), "i'm fine" (1311); bottom = "same order" (173), "not cold" (205). TikTok top = "sweaters" (817), "send this to your moon" (518); bottom = "xmas movie" (235), "same order" (329). Lean: quote hooks + twist, texting.
 - Dec 10-17: top IG = "can't tease back" (1357), "i'm fine" (1334), "warmest hands" (1293); bottom = "ornament" (114), "every story" (120), "pick a tree" (122). TikTok top = "day off" (579), "tease back" (552); bottom = "burnt cookies" (422), "saw gift" (437). Lean: couple moods + quote hooks.
 - Dec 14-21: top IG = "can't tease back" (1364), "gift shopping" (1172); bottom = "christmas spirit loading" (26), "ornament" (114). TikTok top = "saw gift" (651), "packs too much" (596); bottom = "meets her family" (162, only hours old), "burnt cookies" (423). YouTube Nov 30-Dec 18: median 1092 vs 3.4K baseline; top = "3am" (3030), "day off" (2580). Lean: her moods, rapid questions, quote hooks.
+- Dec 17-24: top IG = "no gifts this year" (1539), "paragraph text" (1309); bottom = "christmas spirit loading" (28), "xmas songs" (153). TikTok top = "meets her family" (860), "santa hat" (619); bottom = "dec 23rd" (322, new), "i'm your gift" (504). YouTube Dec 3-21: top = "3am" (3031), "day off" (2596); bottom = "sweaters" (214), "cookie dough" (262).
 Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "tag the…" gets the most shares; use both. Halloween saved for Oct 2027.
 - Nov 16-23: top = "types for 10 minutes" (1826), "bad at goodbyes" (1534), "i missed you" (1502); bottom = "bubble wrap", "50 tabs", "POV: cat when sick". Lean: texting + sweet payoffs, "tag the one who…".
 - Nov 19-26: top IG = "types for 10 min" (1827), "bad at goodbyes" (1537), "i missed you" (1503), "always on 1%" (1317); bottom = "mom finds hiding spot" (143), "cat when sick" (135). TikTok all low (53-545). Lean: texting + sweet payoffs, keep "tag the one who…".
@@ -78,6 +247,7 @@ Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "t
 - 2026-12-10: "when she says <quote>" hooks with a misunderstanding twist hit ~2.3x; non-texting "tag the one who" keeps flopping (evidence: we_need_to_talk 1349, im_fine 1311 vs same_order 173, not_cold 205; IG median ~600).
 - 2026-12-17: relationship-mood topics (her moods, double standards, 3am questions) hit ~3x whatever the hook; christmas-object topics flop even with "when he" (evidence: cant_tease_back 1357, im_fine 1334, still_mad 1289 vs ornament 114, tree 122, wishlist 161; IG median 399).
 - 2026-12-21: rapid question/answer skits about her mood are the top 2 on YouTube, ~2.5x (evidence: three_am 3030, day_off 2580 vs median 1092 for Nov 30-Dec 18).
+- 2026-12-24: an Instagram hit is not a YouTube hit; pick topics by YouTube (evidence: sweaters 1372 on IG but 214 on YouTube, cant_tease_back 1364 vs 1031, we_need_to_talk 1349 vs 1192; YouTube median 1092 for Dec 3-21).
 ## Hook bank
 - "my girl at 3am:" → Kat wakes him with a dramatic question
 - "still mad. (gift fails) ...hug wins" → grumpy Kat, he tries everything
@@ -114,3 +284,4 @@ Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "t
 - 2026-12-18 (Fri): PRODUCTION done: rendered + checked 7 skits (moved top stickers to the bottom strip so nothing covers faces or hides under the caption; centred long stickers), scheduled Jan 8 12:00 → Jan 11 12:00. Booked through Jan 11 12:00.
 - 2026-12-21 (Mon): SCRIPT step: 7 skits (Jan 11 19:30 → Jan 14 19:30) in Pending review. 1 lesson, 5 hooks added (claimed the free daily vidIQ credits for the hook search). Trend search had nothing newer than November. Booked through Jan 11 12:00.
 - 2026-12-22 (Tue): PRODUCTION done: rendered + checked 7 skits (moved him off Kat's face in the sofa/bed two-shots, gave Kat a visible bow, new pink shirt prop instead of the bag, shrank the penguin sticker), scheduled Jan 11 19:30 → Jan 14 19:30. Booked through Jan 14.
+- 2026-12-24 (Thu): SCRIPT step: 14 Kat 3.0 scripts for the January swap, batch 1 (Jan 1 12:00 → Jan 7 19:30) in Pending review. 1 lesson added. Trend search: nothing new from this week. No posts changed. Still booked through Jan 14 with the old videos.
