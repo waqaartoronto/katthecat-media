@@ -43,7 +43,7 @@ Kat = original white cat, Biscuit = original cream tomcat (`KAT` and `BF` in kat
 - `set`: bedroom, kitchen, living, office, bathroom, park, street, cafe. Add `night=True` for night. Older sets still work: xmas (`lights_on`, `star_at`), snowy (`snow=True`).
 - `bg`: #f9d9e6 pink · #ffe3bf peach · #d5e9cf green · #cad8f3 blue · #e4d5f6 lilac · #fff0b8 yellow · #c9ece4 mint.
 - `fg` (front furniture): counter, blanket, sofa, desk. With one, put cats at y about 1450-1500; without, y about 1620.
-- props: tee, dress (`color`, `rot`), chips, fries (`n` = how many are left), cookie, half_cookie, crumbs, plate, jar (`empty`), cookie_tray, bag, laptop, clock (`text`,`text2`,`switch`), gift, phone, shirt, snowman, zzz_cloud. All take x/y/s keyframes and t0/t1. You may add ONE simple new prop per batch to `prop()` in skit.py (flat colour, INK outline 8 px).
+- props: tee, dress (`color`, `rot`), chips, fries (`n` = how many are left), cookie, half_cookie, crumbs, plate, jar (`empty`), cookie_tray, bag, laptop, clock (`text`,`text2`,`switch`), gift, phone, shirt, snowman, zzz_cloud, pillow (`color`, `rot`); bag takes `gift=True` (heart instead of %). On a counter, props sit at y about 1430. All take x/y/s keyframes and t0/t1. You may add ONE simple new prop per batch to `prop()` in skit.py (flat colour, INK outline 8 px).
 - Don't overkill: one room and one idea per video.
 
 ## How to build
