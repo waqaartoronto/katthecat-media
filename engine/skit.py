@@ -96,7 +96,8 @@ def prop(d, p, t):
             d.ellipse([x + dx * s - 9 * s, y + dy * s - 9 * s, x + dx * s + 9 * s, y + dy * s + 9 * s], fill=L.hexc("#5a3a22"))
     elif k == "half_cookie":
         r = 62 * s
-        d.chord([x - r, y - r, x + r, y + r], 200, 520, fill=L.hexc("#d9a15b"), outline=INK, width=8)
+        d.chord([x - r, y - r, x + r, y + r], -20, 160, fill=L.hexc("#d9a15b"), outline=INK, width=8)
+        for dx, dy in ((30, 8), (2, 32), (-24, 36)): d.ellipse([x + (dx - 8) * s, y + (dy - 8) * s, x + (dx + 8) * s, y + (dy + 8) * s], fill=L.hexc("#5a3a22"))
     elif k == "crumbs":
         rng = np.random.default_rng(3)
         for i in range(10):
@@ -122,7 +123,8 @@ def prop(d, p, t):
         col = L.hexc(p.get("color", "#ff8fab"))
         L._rr(d, [x - 80 * s, y - 170 * s, x + 80 * s, y], 10, col)
         d.arc([x - 45 * s, y - 230 * s, x + 45 * s, y - 120 * s], 180, 360, fill=INK, width=10)
-        d.text((x - 30 * s, y - 120 * s), "%", font=ImageFont.truetype(L.FONT, int(80 * s)), fill=INK)
+        if p.get("gift"): L.heart(d, x, y - 85 * s, 34 * s, L.hexc("#ffffff"))
+        else: d.text((x - 30 * s, y - 120 * s), "%", font=ImageFont.truetype(L.FONT, int(80 * s)), fill=INK)
     elif k == "laptop":
         L._rr(d, [x - 190 * s, y - 230 * s, x + 190 * s, y - 20 * s], 16, L.hexc("#3a3d46"))
         d.rectangle([x - 165 * s, y - 205 * s, x + 165 * s, y - 45 * s], fill=L.hexc(p.get("screen", "#1b1d22")))
@@ -163,6 +165,14 @@ def prop(d, p, t):
         n_ = int(L.kf(p.get("n"), t, 7))
         for i in range(n_): fx = x + (i - 3) * 26 * s; L._rr(d, [fx - 13 * s, y - (250 - (i * 37) % 60) * s, fx + 13 * s, y - 90 * s], 5, L.hexc("#ffd257"))
         d.polygon([(x - 100 * s, y - 150 * s), (x + 100 * s, y - 150 * s), (x + 78 * s, y), (x - 78 * s, y)], fill=L.hexc("#e8453c"), outline=INK, width=8)
+    elif k == "pillow":
+        c_, s_ = math.cos(rot), math.sin(rot); pts = []
+        for i in range(48):
+            a_ = i / 48 * 2 * math.pi; ca, sa = math.cos(a_), math.sin(a_)
+            u_, v_ = 150 * math.copysign(abs(ca) ** .45, ca), 78 * math.copysign(abs(sa) ** .45, sa)
+            pts.append((x + (u_ * c_ - v_ * s_) * s, y + (u_ * s_ + v_ * c_) * s))
+        d.polygon(pts, fill=L.hexc(p.get("color", "#ff8fab"))); d.line(pts + pts[:2], fill=INK, width=8, joint="curve")
+        for sx in (-1, 1): d.line([(x + (sx * 105 * c_ - q_ * s_) * s, y + (sx * 105 * s_ + q_ * c_) * s) for q_ in (-35, 35)], fill=(255, 255, 255, 255), width=int(10 * s))
     elif k == "zzz_cloud":
         d.ellipse([x - 160, y - 70, x + 160, y + 70], fill=L.hexc("#ffffff", 220), outline=INK, width=6)
 
