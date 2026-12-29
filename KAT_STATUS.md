@@ -110,10 +110,10 @@
 - Hook: tag the coworker / who's always / **FREEZING**
 - Room: office (desk) · bg #c9ece4 mint
 - 1 Opening, Kat: "[whispers] is a window open?"
-- 2 Gag: 4 cuts of .5 s, clock prop is the thermometer 21° → 23° → 26° → 30°; each cut adds a layer: bow → winter hat → blanket → pillows, only eyes left
+- 2 Gag: 4 cuts of .5 s, clock prop is the thermometer 21° → 23° → 26° → 30°; each cut adds a layer: bow → shirts → one pillow → pillow pile, only eyes left
 - 3 Crash zoom, Kat: "[crying] i can't feel my TAIL!"
 - 4 Punchline: mug in both paws, happy, sticker "everyone else is melting"
-- Props and sfx: clock (text °), pillow, hat, hold mug · sfx pop x4, sting, purr
+- Props and sfx: clock (text °), shirt, pillow, hold mug · sfx pop x4, sting, purr
 - Post: tag the coworker who's always freezing · it's 30 degrees in there. ❄️ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #worklife #mondaymood
 - Why: Monday + January; layers pile up
 
@@ -192,11 +192,11 @@
 ### 14. Thu Jan 14 19:30 · needs_a_nap
 - Plays: send this (always sleepy) · Emotion: sleepy and sweet
 - Hook: send this to / someone who needs a / **NAP**
-- Room: park (then cafe, street, bedroom night) · bg #c9ece4 mint
+- Room: park only (day → night) · bg #c9ece4 mint
 - 1 Opening, Kat: "[yawns] i'm not sleepy..."
-- 2 Gag: 4 cuts of .5 s, asleep in a new place each time: park → cafe with a mug → street standing up → face in a pillow; zzz cloud grows
+- 2 Gag: 4 cuts of .5 s, same spot in the park, asleep in a new way each time: sitting up → holding a mug → loaf → flat with her face in a pillow; daylight turns to night, zzz cloud grows
 - 3 Crash zoom, Kat: "[gasps] i'm AWAKE!"
-- 4 Punchline: tucked in bed at night, voice "[whispers] okay... you too.", sticker "nap time"
+- 4 Punchline: curled up on the pillow under the night sky, voice "[whispers] okay... you too.", sticker "nap time"
 - Props and sfx: zzz_cloud, pillow, hold mug · sfx purr, boing x3, sting
 - Post: send this to someone who needs a nap · permission granted. 😴 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #sleepy #selfcare
 - Why: 0-1 'send this' per 7; sweet payoff
@@ -280,3 +280,4 @@ Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "t
 - 2026-12-24 (Thu): SCRIPT step: 14 Kat 3.0 scripts for the January swap, batch 1 (Jan 1 12:00 → Jan 7 19:30) in Pending review. 1 lesson added. Trend search: nothing new from this week. No posts changed. Still booked through Jan 14 with the old videos.
 - 2026-12-25 (Fri): PRODUCTION done, SWAP DONE Jan 1-7: rendered + checked 14 Kat 3.0 videos (7.7-10.7 s, voice from ELEVENLABS_API_KEY) and swapped them into the 14 booked posts Jan 1 12:00 → Jan 7 19:30 (same slots, nothing added or deleted). Fixes: props moved onto the counter, clipped stickers shrunk, half cookie now looks half; new pillow prop, bags take gift=True (heart instead of %). Still booked through Jan 14 19:30; Jan 8-14 are still the old videos (batch 2: script Dec 28, production Dec 29).
 - 2026-12-28 (Mon): SCRIPT step: 14 Kat 3.0 scripts for the January swap, batch 2 (Jan 8 12:00 → Jan 14 19:30) in Pending review. 5 hooks added, no new lesson. Trend search: nothing new from this week. Checked: all 14 swapped Kat 3.0 posts for Jan 1-7 are in place. No posts changed. Still booked through Jan 14.
+- 2026-12-28 (daily check): corrected 2 pending scripts to fit the guide: #7 office_freezing (winter hat is not in the engine and box is already the one new prop: now shirts and pillows), #14 needs_a_nap (four rooms → one room, park day to night). No posts changed.
