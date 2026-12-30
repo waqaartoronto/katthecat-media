@@ -61,10 +61,10 @@ R = dict(set="living", bg="#ffe3bf")
 lab = lambda a, b="", c="#ffffff": [(a, 0, 9, 540, 570, c, 110, -3)]
 build("mom_video_call", ("POV:", "your mom on a", "VIDEO CALL"), [
     opening(K(eyes="happy", mouth="open", blush="big", bounce=.5), "[excited] hi baby! can you see me?", **R),
-    cut(R, 0, .65, "ding", actors=[kat(K(eyes="open", mouth="w"), y=[[0, 2440], [.6, 2400]])], stickers=lab("mom")),
-    cut(R, 0, .65, actors=[kat(K(eyes="open", mouth="o"), size=1080)], cam=cam(4.2, 4.6, 410, 1230, dur=1)),
+    cut(R, 0, .65, "ding", actors=[kat(K(eyes="open", mouth="w"), y=[[0, 2370], [.6, 2310]])], stickers=lab("mom")),
+    cut(R, 0, .65, actors=[kat(K(eyes="open", mouth="o"), size=1080)], cam=cam(4.2, 4.6, 435, 1200, dur=1)),
     cut(R, 0, .65, actors=[kat(K(eyes="open", mouth="w"), y=3400)], stickers=lab("mom?")),
-    cut(R, 0, .65, actors=[kat(K(eyes="open", mouth="w"), x=850, y=[[0, 2440], [.6, 2380]])], stickers=lab("4 minutes later", c="#ffd23f")),
+    cut(R, 0, .65, actors=[kat(K(eyes="open", mouth="w"), x=850, y=[[0, 2370], [.6, 2290]])], stickers=lab("4 minutes later", c="#ffd23f")),
     boom(R, "[shouting] is this thing ON?!", 0, actors=[kat(K(eyes="open", mouth="open", look=.6, shake=.5), size=1300, y=1700)], cam=crash(z=1.35)),
     dict(R, dur_min=1.7, actors=[kat([[0, K(eyes="happy", mouth="w", blush="big", hold="heart", extras=["hearts"])], [.8, K(eyes="open", mouth="o", hold="heart")]])], cam=cam(1.0, 1.06, dur=2), stickers=[("call ended", .8, 9, 540, 570, "#ff6b6b", 130, -4)], sfx=[(.1, "pop", .3), (.8, "boing", .4)]),
 ])
@@ -126,7 +126,7 @@ build("office_freezing", ("tag the coworker", "who's always", "FREEZING"), [
     cut(R, K(eyes="teary", mouth="wobble", look=-1, shake=.6), .55, props=[th("26°")] + SH + PW[:1]),
     cut(R, K(eyes="open", mouth="w", shake=.7), .7, props=[th("30°")] + PW),
     boom(R, "[crying] i can't feel my TAIL!", K(eyes="cry", mouth="open", shake=.8), props=PW, cam=crash(z=1.3)),
-    end(R, K(eyes="happy", mouth="w", blush="big", hold="mug"), "everyone else is melting", d=1.7, sfx="purr", size=80, y=780, props=[th("30°")]),
+    end(R, K(eyes="happy", mouth="w", blush="big", hold="mug"), "everyone else is melting", d=1.7, sfx="purr", size=70, y=780, props=[th("30°")]),
 ])
 
 # 8 ------------------------------------------------------------ bigger half
