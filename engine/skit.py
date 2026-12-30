@@ -174,7 +174,13 @@ def prop(d, p, t):
         d.polygon(pts, fill=L.hexc(p.get("color", "#ff8fab"))); d.line(pts + pts[:2], fill=INK, width=8, joint="curve")
         for sx in (-1, 1): d.line([(x + (sx * 105 * c_ - q_ * s_) * s, y + (sx * 105 * s_ + q_ * c_) * s) for q_ in (-35, 35)], fill=(255, 255, 255, 255), width=int(10 * s))
     elif k == "zzz_cloud":
-        d.ellipse([x - 160, y - 70, x + 160, y + 70], fill=L.hexc("#ffffff", 220), outline=INK, width=6)
+        d.ellipse([x - 160 * s, y - 70 * s, x + 160 * s, y + 70 * s], fill=L.hexc(p.get("color", "#ffffff"), 220), outline=INK, width=6)
+    elif k == "box":   # open cardboard box, x = middle, y = bottom
+        c_, s_ = math.cos(rot), math.sin(rot)
+        q = lambda P: [(x + (a_ * c_ - b_ * s_) * s, y + (a_ * s_ + b_ * c_) * s) for a_, b_ in P]
+        for pts, col in (([(-150, -200), (150, -200), (150, 0), (-150, 0)], "#d9a873"), ([(-150, -200), (-205, -150), (-195, -120), (-150, -160)], "#c48f59"), ([(150, -200), (205, -150), (195, -120), (150, -160)], "#c48f59")):
+            d.polygon(q(pts), fill=L.hexc(col)); d.line(q(pts + pts[:2]), fill=INK, width=8, joint="curve")
+        d.polygon(q([(-24, -196), (24, -196), (24, -120), (-24, -120)]), fill=L.hexc("#f0d9b0"))
 
 
 # ---------------------------------------------------------------- actors
