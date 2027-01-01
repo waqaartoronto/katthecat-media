@@ -17,7 +17,91 @@
 - In the SCRIPT report, start the table with "Kat 3.0" and give for each video: slot | hook (small / mid / KEY) | who people will tag | Kat's emotion | the gag in one line.
 
 ## Pending review
-(none)
+**KAT 3.0 · 7 new videos (Fri Jan 15 12:00 → Mon Jan 18 12:00).** Written 2026-12-31. These are NEW posts in empty slots (createScheduledPost), no swap. All: 7-11 s, opening close-up → gag → crash() → loop. Build file: `engine/build_k3_jan15.py`, mp4 `2027-01/k3_<slug>.mp4`. New prop this batch: `cheese` (yellow wedge with holes). No negative `ears` values.
+
+### 1. Fri Jan 15 12:00 · payday_rich
+- Plays: type: big spender · Emotion: rich and glamorous, then shocked
+- Hook: tag the one / who's only rich on / **PAYDAY**
+- Room: street · bg #fff0b8 yellow
+- 1 Opening, Kat: "[excited] i'm RICH!"
+- 2 Gag: 5 cuts of .5 s: bags and gifts pile up around her (1 → 3 → 5 → 8 → 11) while the sticker drops: "$900" → "$540" → "$210" → "$38" → "$2"
+- 3 Crash zoom, Kat: "[gasps] where did it GO?!"
+- 4 Punchline: bags behind her, she holds up one single fry, sticker "see you in 2 weeks"
+- Props and sfx: bag, gift, fries n=1 · sfx pop x5, sting, ding
+- Post: tag the one who's only rich on payday · it was a beautiful four hours. 💸 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #payday #friday
+- Why: lesson: solo Kat as someone you know; posted on a real payday Friday; money falls every cut
+
+### 2. Fri Jan 15 19:30 · hears_cheese
+- Plays: your cat · Emotion: asleep, then laser focus
+- Hook: POV: / your cat hears / **CHEESE**
+- Room: kitchen (counter) night · bg #cad8f3 blue
+- 1 Opening, Kat: "[whispers] was that... cheese?"
+- 2 Gag: 4 cuts of .5 s, cheese on the counter stays still, Kat is closer every cut without ever moving: only ears at the far edge → half a face → next to it → face filling the screen
+- 3 Crash zoom, Kat: "[shouting] i haven't eaten in YEARS!"
+- 4 Punchline: cheese gone, crumbs, Kat in an innocent loaf, sticker "what cheese?"
+- Props and sfx: NEW PROP cheese, crumbs · sfx pop, boing x3, sting, crunch
+- Post: POV: your cat hears cheese · she was asleep two floors away. 🧀 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #catlife #catsoftiktok
+- Why: lesson: "POV: your cat" = best YouTube format (32K twice)
+
+### 3. Sat Jan 16 12:00 · mom_wrong_name
+- Plays: mom · Emotion: confident, then totally lost
+- Hook: POV: / your mom forgot your / **NAME**
+- Room: living · bg #ffe3bf peach
+- 1 Opening, Kat: "[shouting] Anna! Max! no... Ben!"
+- 2 Gag: 5 cuts of .45 s, a new face and a name sticker each time: "your sister" → "your cousin" → "your aunt" → "the dog" → "the neighbor's dog"
+- 3 Crash zoom, Kat: "[sighs] YOU! whoever you are!"
+- 4 Punchline: Kat sweet, holds a heart, voice "[softly] dinner's ready, Max.", sticker "max is the dog"
+- Props and sfx: hold heart · sfx pop x5, sting, ding
+- Post: POV: your mom forgot your name · she made you. she picked it. 💛 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #momsoftiktok #momlife
+- Why: mom works on YouTube (27K, 13K); readable with the sound off
+
+### 4. Sat Jan 16 19:30 · cant_whisper
+- Plays: best friend: the loud one · Emotion: sneaky, then LOUD
+- Hook: tag the friend / who can't / **WHISPER**
+- Room: cafe · bg #e4d5f6 lilac
+- 1 Opening, Kat: "[whispers] okay, don't look, but..."
+- 2 Gag: 4 cuts of .5 s, Kat leans in closer and her mouth gets bigger, sticker "volume 1" → "volume 20" → "volume 60" → "volume 100", cookie and plate shake harder each time
+- 3 Crash zoom, Kat: "[shouting] he's RIGHT THERE!"
+- 4 Punchline: Biscuit pops in at the edge, staring, no line; Kat hides behind her mug, sticker "everyone heard"
+- Props and sfx: plate, cookie, hold mug · Biscuit silent · sfx pop x4, sting, gulp
+- Post: tag the friend who can't whisper · the next table knows everything now. 🤫 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #bestfriend #bestie
+- Why: lesson: one tiny true habit; big emotion flip
+
+### 5. Sun Jan 17 12:00 · dad_lights
+- Plays: dad · Emotion: tired, then outraged
+- Hook: tag the dad / who turns off every / **LIGHT**
+- Room: bedroom (day look = light on, night=True = light off) · bg #d5e9cf green
+- 1 Opening, Kat: "[sighs] who left this on?"
+- 2 Gag: 5 cuts of .45 s, same spot: off → on → off → on → off, Kat angrier each time, sticker "click" jumps around
+- 3 Crash zoom, Kat: "[shouting] we don't own the power company!"
+- 4 Punchline: dark room, Kat walks off proud and bumps (boing, shake), sticker "saved: 2 cents"
+- Props and sfx: bowtie blue · sfx pop x5, sting, boing
+- Post: tag the dad who turns off every light · you were still in the room. 💡 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #dadsoftiktok #dadlife
+- Why: dad habit everybody knows; the whole screen changes every cut
+
+### 6. Sun Jan 17 19:30 · picks_a_movie
+- Plays: girlfriend / boyfriend (couple) · Emotion: very serious about it
+- Hook: tag the one / who picks a movie for / **2 HOURS**
+- Room: living (sofa) night · bg #f9d9e6 pink
+- 1 Opening, Kat: "[softly] hmm... not this one."
+- 2 Gag: 4 cuts of .5 s, clock 8:00 → 8:40 → 9:20 → 10:00; fries n = 8 → 5 → 2 → 0; Biscuit goes from happy to flat to fast asleep, Kat never looks away
+- 3 Crash zoom, Kat: "[excited] found it!"
+- 4 Punchline: Biscuit asleep with zzz, Kat glowing, voice "[whispers] we've seen it 12 times.", sticker "movie night"
+- Props and sfx: clock, fries · Biscuit silent · sfx pop x4, tada, purr
+- Post: tag the one who picks a movie for 2 hours · the snacks never had a chance. 🍿 send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #couplegoals #movienight
+- Why: the only couple video of the 7; time passes on screen; Sunday night
+
+### 7. Mon Jan 18 12:00 · before_coffee
+- Plays: coworker · Emotion: dead inside, then pure sunshine
+- Hook: tag the coworker / don't talk to them before / **COFFEE**
+- Room: office (desk) · bg #c9ece4 mint
+- 1 Opening, Kat: "[sighs] not yet."
+- 2 Gag: 4 cuts of .5 s: phone rings, flat stare → laptop opens, flat stare → mug appears, one sip, eyes half awake → second sip, sparkles
+- 3 Crash zoom, Kat: "[excited] GOOD MORNING!"
+- 4 Punchline: no mug, flat face again, same frame as the opening, sticker "cup empty"
+- Props and sfx: phone, laptop, hold mug · sfx ding, pop, gulp x2, tada, boing
+- Post: tag the coworker you can't talk to before coffee · she loves you. after 10 am. ☕ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #coworkers #monday
+- Why: Monday noon; perfect loop back to the first frame
 
 ## Scheduled
 Booked through Thu Jan 14, 19:30. Next empty slot: Fri Jan 15, 12:00 (Waqar travels Dec 18 - Jan 15).
@@ -32,6 +116,7 @@ Booked through Thu Jan 14, 19:30. Next empty slot: Fri Jan 15, 12:00 (Waqar trav
 "ready in 5 minutes" (Kat 3.0 sample), always late, hangry, falls asleep in movies, steals your food, one more hug, overthinker/text back, waiting all day for you, blanket stealer, always on phone, 100 reels a day, "i'm not hungry" fries, snooze 10 times, sings in the car, "i don't mind" dinner, fixes your bad days, "almost ready", "we have food at home", "i'll be quick" store, steals the remote, gym buddy, laughing at the worst time, memes at 3am, ice cold feet, cat when you sit on the floor, "just one episode", steals your hoodie, never lets you pay, mom says "we'll see", replies "k", takes 100 photos of you, always wants dessert, loses their keys, dad's shortcut, cat when you're on a call, dances in the kitchen, daily packages, talks to plants, mom "clean your room", plans every trip, cat on a rainy day, can't keep secrets, talks during movies, types for 10 minutes, long voice notes, "i missed you", brings snacks, bad at goodbyes, cat when you're sick, worst jokes, 50 tabs open, bubble wrap, cat when you vacuum, always on 1%, mom finds your hiding spot, reads the ending first, names every dog, steals your spot, dad naps on the couch, loudest sneeze, black friday "just looking", while they're out partying, wizard laptop fix, send this to your person (cocoa/snow/boop), piggyback star on the tree, loading date night, 11:59pm nov 30 christmas, advent calendar early, leaves you on read, shakes every gift, pretends he forgot, eats the cookie dough, "not cold", cries at christmas movies, "one more game", screenshots your texts, asleep wrapping gifts, matching sweaters, hides your gift too well, texts from the next room, my moon montage, "we need to talk", double texts, first snowball, same order, "i'm fine", posts you on every story, 1000 christmas lights, worm question at 3am, still mad (gifts fail, hug wins), can't pick a christmas tree, peeks at your phone, warmest hands, burnt christmas cookies, 10 foot wishlist, already saw their gift, real day off, can't tease back, hides your homemade ornament, xmas songs since nov 1st, gift shopping for himself, christmas spirit loading, packs too much, wrapping gift loading, steals santa hat, decorates while she's out, mistletoe everywhere, meets her family, "no gifts this year", regift, paragraph text, naughty or nice loading, "i'm your gift", dec 23 shopper, tracking santa, 11:59pm christmas eve, hinted for 3 months, christmas dinner loading, soft launch, man cold, "do you still love me" call, what day is it, resolution lists, nye outfit loading, shrunk sweater, snowman of her, countdown practice, poor innocent me, stay up till midnight, 11:59pm new year's eve, random day each month recap, resolution broken jan 1, new year new me 5am, contact name, door open in january, "i'm not jealous", "i'll cook tonight", old baby photos, 30 day challenge, cut own bangs, flowers for no reason, closet clean before guests, used all the hot water, send this 2027 goals, tries to act nonchalant, "do whatever you want", mad at you for a dream, "come outside" text, "what are you thinking about?", "i'm not tired", "we need to save money", bedtime questions, "calm down", "never mind", ask him how he feels, full name, "be honest" (same bow), wrong but won't admit it (penguins), "this is my year", cat when you start a diet, happy when plans get cancelled, mom saves gift bags, dad guards the thermostat, too many pillows, still on vacation at work, "telling mom", cat when you go to the bathroom, says sorry to everything, dishes are soaking, can't find anything, googles symptoms, someone you're proud of, cat at 5am, nothing to wear, mom on a video call, scared of spiders, dad never reads instructions, heard you but says "what?", always freezing at work, wants the bigger half, cat's new bed (box), cries at ads, mom says we're leaving, cleans when angry, secret baby voice, needs a nap
 Unused old topics (ok to reuse as couple skits): (none left).
 ## Notes
+- Dec 24-31: top IG = "man cold" (1374), "hinted 3 months" (1348); bottom = "tracking santa" (144), "nye outfit" (148). TikTok top = "what day is it" (611), "nye outfit" (561); bottom = "hinted" (32), "innocent me" (319, only hours old). YouTube Dec 10-28 (all old couple style): median 1040, top = "3am" (3036), "day off" (2597); 6 shares in total over 38 videos. First Kat 3.0 stats come with the next SCRIPT run.
 - Dec 21-28: top IG = "no gifts this year" (1540), "man cold" (1372); bottom = "tracking santa" (143), "naughty or nice" (155). TikTok top = "meets her family" (862), "no gifts" (588); bottom = "hinted 3 months" (32), "what day is it" (182, only hours old). YouTube Dec 7-25 (all old couple style): median about 1.07K, top = "3am" (3035), "day off" (2597), "no gifts" (2297); almost no shares. First Kat 3.0 posts go out Jan 1, so no 3.0 stats yet.
 - Production setup (one time): environment Network access allows api.elevenlabs.io (done Nov 26); ElevenLabs key goes in the environment variable ELEVENLABS_API_KEY. engine/preflight.py checks both. The key has no user_read permission (fine: TTS works). Render with /usr/local/bin/python3; if PIL import fails, pip install --ignore-installed pillow.
 - Nov 26-Dec 3: top IG = "11:59pm nov 30" (1338), "date night loading" (1315); bottom = "shakes every gift" (124), "black friday" (129). TikTok top = "date night" (829), "wizard" (537); bottom = "sneeze" (118), "send this" (145). Lean: trend formats + sweet payoffs.
@@ -53,6 +138,7 @@ Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "t
 - 2026-12-17: relationship-mood topics (her moods, double standards, 3am questions) hit ~3x whatever the hook; christmas-object topics flop even with "when he" (evidence: cant_tease_back 1357, im_fine 1334, still_mad 1289 vs ornament 114, tree 122, wishlist 161; IG median 399).
 - 2026-12-21: rapid question/answer skits about her mood are the top 2 on YouTube, ~2.5x (evidence: three_am 3030, day_off 2580 vs median 1092 for Nov 30-Dec 18).
 - 2026-12-24: an Instagram hit is not a YouTube hit; pick topics by YouTube (evidence: sweaters 1372 on IG but 214 on YouTube, cant_tease_back 1364 vs 1031, we_need_to_talk 1349 vs 1192; YouTube median 1092 for Dec 3-21).
+- 2026-12-31: "his X vs mine" side-by-side comparisons flop on YouTube (evidence: resolution_lists 269 [3 days old], paragraph_text 472, man_cold 936 vs median 1040 for Dec 10-28).
 ## Hook bank
 - "ways we are complete opposites" → two fast matching shots, Kat wild, the other one asleep
 - "if you want to understand her, look at her cat" → Kat shows her owner's habits one by one
@@ -99,3 +185,4 @@ Stats lean (Dec 24, YouTube): "POV: your cat" and mom/dad get the most views, "t
 - 2026-12-28 (Mon): SCRIPT step: 14 Kat 3.0 scripts for the January swap, batch 2 (Jan 8 12:00 → Jan 14 19:30) in Pending review. 5 hooks added, no new lesson. Trend search: nothing new from this week. Checked: all 14 swapped Kat 3.0 posts for Jan 1-7 are in place. No posts changed. Still booked through Jan 14.
 - 2026-12-28 (daily check): corrected 2 pending scripts to fit the guide: #7 office_freezing (winter hat is not in the engine and box is already the one new prop: now shirts and pillows), #14 needs_a_nap (four rooms → one room, park day to night). No posts changed.
 - 2026-12-29 (Tue): PRODUCTION done, SWAP DONE Jan 8-14: rendered + checked 14 Kat 3.0 videos (8.0-10.8 s) and swapped them into the 14 booked posts Jan 8 12:00 → Jan 14 19:30 (same slots, nothing added or deleted). Fixes: no droopy ears in this batch (any negative `ears` value hides the ears and makes Kat look bald in close-ups; Jan 1-7 still has some), tower and boxes kept on screen, double "instructions" text removed, new box prop. Booked through Jan 14 19:30. Next SCRIPT run: 7 from Jan 15 12:00.
+- 2026-12-31 (Thu): SCRIPT step: 7 Kat 3.0 scripts (Jan 15 12:00 → Jan 18 12:00) in Pending review. 1 lesson added. Trend search: nothing dated this week. No posts changed. Booked through Jan 14 19:30.
