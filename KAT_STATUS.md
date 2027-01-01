@@ -93,14 +93,14 @@
 
 ### 7. Mon Jan 18 12:00 · before_coffee
 - Plays: coworker · Emotion: dead inside, then pure sunshine
-- Hook: tag the coworker / don't talk to them before / **COFFEE**
+- Hook: tag the coworker / who can't talk before / **COFFEE**
 - Room: office (desk) · bg #c9ece4 mint
 - 1 Opening, Kat: "[sighs] not yet."
 - 2 Gag: 4 cuts of .5 s: phone rings, flat stare → laptop opens, flat stare → mug appears, one sip, eyes half awake → second sip, sparkles
 - 3 Crash zoom, Kat: "[excited] GOOD MORNING!"
 - 4 Punchline: no mug, flat face again, same frame as the opening, sticker "cup empty"
 - Props and sfx: phone, laptop, hold mug · sfx ding, pop, gulp x2, tada, boing
-- Post: tag the coworker you can't talk to before coffee · she loves you. after 10 am. ☕ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #coworkers #monday
+- Post: tag the coworker who can't talk before coffee · she loves you. after 10 am. ☕ send this to them 💌 #katthecat #catcartoon #relatable #tagafriend #fyp #coworkers #monday
 - Why: Monday noon; perfect loop back to the first frame
 
 ## Scheduled
