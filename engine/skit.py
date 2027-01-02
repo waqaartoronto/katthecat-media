@@ -175,6 +175,12 @@ def prop(d, p, t):
         for sx in (-1, 1): d.line([(x + (sx * 105 * c_ - q_ * s_) * s, y + (sx * 105 * s_ + q_ * c_) * s) for q_ in (-35, 35)], fill=(255, 255, 255, 255), width=int(10 * s))
     elif k == "zzz_cloud":
         d.ellipse([x - 160 * s, y - 70 * s, x + 160 * s, y + 70 * s], fill=L.hexc(p.get("color", "#ffffff"), 220), outline=INK, width=6)
+    elif k == "cheese":   # yellow wedge, x = middle, y = bottom
+        top, side = [(x - 130 * s, y - 95 * s), (x + 70 * s, y - 165 * s), (x + 130 * s, y - 95 * s)], [(x - 130 * s, y - 95 * s), (x + 130 * s, y - 95 * s), (x + 130 * s, y), (x - 130 * s, y)]
+        for pts, col in ((side, "#ffc93c"), (top, "#ffe08a")):
+            d.polygon(pts, fill=L.hexc(col)); d.line(pts + pts[:2], fill=INK, width=8, joint="curve")
+        for dx, dy, r in ((-75, -48, 19), (-5, -30, 13), (55, -55, 23), (100, -22, 10)):
+            d.ellipse([x + (dx - r) * s, y + (dy - r) * s, x + (dx + r) * s, y + (dy + r) * s], fill=L.hexc("#e0a21b"), outline=INK, width=5)
     elif k == "box":   # open cardboard box, x = middle, y = bottom
         c_, s_ = math.cos(rot), math.sin(rot)
         q = lambda P: [(x + (a_ * c_ - b_ * s_) * s, y + (a_ * s_ + b_ * c_) * s) for a_, b_ in P]
